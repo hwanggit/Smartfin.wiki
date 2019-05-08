@@ -2,7 +2,7 @@
 
 The ride identification number for this experiment was 14888. This can be used to look up the “ride session” on the Smartfin website where you can download the data for your own analysis. Oceanographers at SIO let us use the CDIP buoy calibrator, and we got a really nice-looking sine wave for this experiment. 
 
-Data was recorded at a sampling rate of 5 Hz, and the buoy calibrator was set to generate “waves” with a 6.25 second period, corresponding to a peak frequency at 0.16 Hz. The vertical displacement (or “wave height”) was set to be 1.8m.
+> Data was recorded at a sampling rate of 5 Hz, and the buoy calibrator was set to generate “waves” with a 6.25 second period, corresponding to a peak frequency at 0.16 Hz. The vertical displacement (or “wave height”) was set to be 1.8m.
 
 ![image1](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image1.png)
 
@@ -17,7 +17,7 @@ we got from the FFT of acceleration, in this case it was approx 0.16)
 
 ![image2](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image2.png)
 
-Our algorithm produced the following results: a reported peak frequency of **0.159651669086** and a reported wave height of **1.74061502787**. Again, the actual expected value for peak frequency was 0.16 and for wave height was 1.8m. We calculate the percent error in the table below. 
+> Our algorithm produced the following results: a reported peak frequency of **0.159651669086** and a reported wave height of **1.74061502787**. Again, the actual expected value for peak frequency was 0.16 and for wave height was 1.8m. We calculate the percent error in the table below. 
 
 ![table1](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/table1.png)
 
@@ -29,15 +29,15 @@ We can use a method of doubly integrating our vertical acceleration data to obta
 
 ![table2](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/table2.png)
 
-In this experiment, we see that our double integration wave analysis performs similarly to our spectral analysis when determining wave height. 
+> In this experiment, we see that our double integration wave analysis performs similarly to our spectral analysis when determining wave height. 
 
 ### Analysis of Results
 
-When analyzing near-perfect waves, our methodology for determining wave height and period closely matches what we expected. These experiments demonstrate that our methodologies are basically correct (<5% error) for each of these statistics in this best-case scenario. However, real world ocean data does not look exactly like the near-perfect data that we tested in this experiment, as exemplified by the image below. 
+> When analyzing near-perfect waves, our methodology for determining wave height and period closely matches what we expected. These experiments demonstrate that our methodologies are basically correct (<5% error) for each of these statistics in this best-case scenario. However, real world ocean data does not look exactly like the near-perfect data that we tested in this experiment, as exemplified by the image below. 
 
 ![image4](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image4.png)
 
-Since ocean waves will always have irregular waves due to fundamental variability on the sea surface [CDIP], we will have to calculate wave characteristics using statistical terms. For significant wave height, we will take the mean of the largest ⅓ of waves recorded during the sampling period. CDIP normally calculates these characteristics over a short-term period, for example, for one hour or less. The majority of CDIP’s parameters are calculated over a 30 minute time period. 
+> Since ocean waves will always have irregular waves due to fundamental variability on the sea surface [CDIP], we will have to calculate wave characteristics using statistical terms. For significant wave height, we will take the mean of the largest ⅓ of waves recorded during the sampling period. CDIP normally calculates these characteristics over a short-term period, for example, for one hour or less. The majority of CDIP’s parameters are calculated over a 30 minute time period. 
 
 ## Experiment 2: Pool Displacement Controlled Experiment
 
@@ -57,11 +57,11 @@ The next test that we did was a controlled pool experiment in the UCSD Canyonvie
 
 ### Double Integration Wave Train Analysis
 
-After doubly integrating, detrending, and filtering the results of each integration step, we obtain the following graphs of Vertical displacement vs. Time for each of the sub-experiments. 
+> After doubly integrating, detrending, and filtering the results of each integration step, we obtain the following graphs of Vertical displacement vs. Time for each of the sub-experiments. 
 
 ![image6](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image6.png)
 
-Again, we can view the wave heights that were produced in order to analyze our standard error in calculating the significant wave height using each of these methods. 
+> Again, we can view the wave heights that were produced in order to analyze our standard error in calculating the significant wave height using each of these methods. 
 
 ![table3](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/table3.png)
 
