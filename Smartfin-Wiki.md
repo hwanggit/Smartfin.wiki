@@ -8,9 +8,9 @@ The Smartfin Project aims to unite the surfing community and the research commun
 
 This project is also dedicated under the Engineers for Exploration program at UCSD, led by Phil and Jasmine Simmons, who have employed a team of engineers in Ryan Kastner's group-project course CSE 145 to take the next big steps for this project! Their goals for this quarter are the following:
 
-#1. Determine the initial orientation of the Smartfin when it is powered on.
-#2. Calculate the Wave height, frequency, and direction based on its orientation.
-#3. Innovate new ways of tracking the geolocation of each Smartfin, and improve the robustness of data collection.
+## 1. Determine the initial orientation of the Smartfin when it is powered on.
+## 2. Calculate the Wave height, frequency, and direction based on its orientation.
+## 3. Innovate new ways of tracking the geolocation of each Smartfin, and improve the robustness of data collection.
 
 More on these topics on the next pages...
 
