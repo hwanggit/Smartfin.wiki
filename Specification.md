@@ -74,7 +74,9 @@ This is included in the project schedule section of the wiki.
 3. Render models of IMU behaviour and motion to more accurately predict direction.
 4. Use magnetometer in conjunction with wave density.
 
-### Hardware/Software
+
+## Hardware/Software
+
 
 In terms of hardware, we will be working exclusively with the Smartfin that has been developed by Scripps and handed out to surfers, mostly in the San Diego region but also in other parts of the world. We have a surfboard available for use for testing in the ocean (Jasmine’s longboard) as well as an extra fin that anyone on the team can borrow for testing within the lab. We shouldn’t need anything else to accomplish this project. For software, we will be coding in Python and using Jupyter notebooks as well as a shared Github repo in order to share all of our updated work with each other as well as Prof. Ryan Kastner and other students in the class at the end of the quarter. We will write up our documentation in our shared google drive folder.  
 
