@@ -1,6 +1,6 @@
 + **[Home](https://github.com/hwanggit/Smartfin/wiki)**
 + **[About](https://github.com/hwanggit/Smartfin/wiki/About)**
-+ **[Documentation](https://github.com/hwanggit/Smartfin/wiki/Documentation)**
++ **[Documentation](https://github.com/hwanggit/Smartfin/wiki/Abstract)**
    + **[Abstract](https://github.com/hwanggit/Smartfin/wiki/Abstract)**
    + **[Specification](https://github.com/hwanggit/Smartfin/wiki/Specification)**
    + **[Milestones](https://github.com/hwanggit/Smartfin/wiki/Milestones)**
