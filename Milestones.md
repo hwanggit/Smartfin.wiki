@@ -1,4 +1,4 @@
-# Milestone 1
+# Milestone 1 - Thursday May 9th 2019
 
 ## Experiment 1: Buoy Calibrator Controlled Experiment 
 
