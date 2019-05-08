@@ -57,16 +57,14 @@ The next test that we did was a controlled pool experiment in the UCSD Canyonvie
 
 ### Double Integration Wave Train Analysis
 
-> After doubly integrating, detrending, and filtering the results of each integration step, we obtain the following graphs of Vertical displacement vs. Time for each of the sub-experiments. 
+After doubly integrating, detrending, and filtering the results of each integration step, we obtain the following graphs of Vertical displacement vs. Time for each of the sub-experiments. 
 
 ![image6](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image6.png)
 
-> Again, we can view the wave heights that were produced in order to analyze our standard error in calculating the significant wave height using each of these methods. 
+Again, we can view the wave heights that were produced in order to analyze our standard error in calculating the significant wave height using each of these methods. 
 
 ![table3](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/table3.png)
 
 ## Experiment 3: Real World Ocean Experiment
 
-### Description
-
-	In order to determine how our methodology would perform in an actual real world setting, we had a surfer float in the ocean on their surfboard. We then calculated the significant wave height from that data, and attempted to compare it against CDIP data taken from the same day. 
+In order to determine how our methodology would perform in an actual real world setting, we had a surfer float in the ocean on their surfboard. We then calculated the significant wave height from that data, and attempted to compare it against CDIP data taken from the same day. 
