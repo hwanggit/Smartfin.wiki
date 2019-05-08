@@ -15,19 +15,16 @@
 Methodology
 
 ## Our approach
-### General
+### General & Technical
 
 1. This research uses a community-based approach to collect data in nearshore environments by distributing wireless embedded sensors in surfboard fins to surfers, called the Smartfin. 
 2. We create a data processing framework for the IMU data collected by the Smartfin in order to generate wave statistic information, including: significant wave height, wave period, and wave direction, for global scientific use. 
+3. Specifically, we perform spectral analysis through the use of FFTs to convert time-based acceleration signals into frequency-domain based displacement signals to determine wave period and significant wave height. 
 
-### Technical
-
-Specifically, we perform spectral analysis through the use of FFTs to convert time-based acceleration signals into frequency-domain based displacement signals to determine wave period and significant wave height. 
-
-## Experimentation
+### Experimentation
 
 Our algorithms will be tested in two ways, the first involves validating our algorithms in controlled environments, such as by doing pool simulations and testing on a buoy calibrator; the second experimental setup involves testing in real-world ocean conditions. 
 
-## Conclusion
+### Conclusion
 
 We *know* that our approach will be useful because it will make nearshore oceanographic data more accessible to scientists and oceanographers. 
