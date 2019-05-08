@@ -6,14 +6,13 @@
 
 ![text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/Screen%20Shot%202019-05-08%20at%202.01.41%20PM.png)
 
-> This project is also dedicated under the Engineers for Exploration program at UCSD, led by Phil and Jasmine Simmons, who have employed a team of engineers in Ryan Kastner's group-project course CSE 145 to take the next big steps for this project! 
+> This project is also dedicated under the Engineers for Exploration program at UCSD, led by Phil Bresnahan and Jasmine Simmons, who have employed a team of engineers in Ryan Kastner's group-project course CSE 145 to take the next big steps for this project! 
 
 ***
 
 Their goals for this quarter are the following:
 
 ***
-
 
 ## 1. Determine the initial orientation of the Smartfin when it is powered on.
 ## 2. Calculate the Wave height, frequency, and direction based on its orientation.
