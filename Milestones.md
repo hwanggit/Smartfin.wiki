@@ -2,8 +2,6 @@
 
 ## Experiment 1: Buoy Calibrator Controlled Experiment 
 
-### Description
-
 The ride identification number for this experiment was 14888. This can be used to look up the “ride session” on the Smartfin website where you can download the data for your own analysis. Oceanographers at SIO let us use the CDIP buoy calibrator, and we got a really nice-looking sine wave for this experiment. 
 
 Data was recorded at a sampling rate of 5 Hz, and the buoy calibrator was set to generate “waves” with a 6.25 second period, corresponding to a peak frequency at 0.16 Hz. The vertical displacement (or “wave height”) was set to be 1.8m.
