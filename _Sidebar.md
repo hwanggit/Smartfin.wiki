@@ -5,4 +5,5 @@
    + **[Specification](https://github.com/hwanggit/Smartfin/wiki/Specification)**
    + **[Milestones](https://github.com/hwanggit/Smartfin/wiki/Milestones)**
 + **[Schedule](https://github.com/hwanggit/Smartfin/wiki/Schedule)**
++ **[Solutions](https://github.com/hwanggit/Smartfin/wiki/Solutions)
 + **[References](https://github.com/hwanggit/Smartfin/wiki/References)**
