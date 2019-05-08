@@ -1,1 +1,1 @@
-asdf
+https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image1.png
