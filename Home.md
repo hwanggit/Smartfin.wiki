@@ -1,5 +1,7 @@
 ## Welcome to the Smartfin wiki! 
 
+Note: Use the sidebar to visit documentation, schedule, milestones, and references!
+
 [Visit Here](https://smartfin.org)
 
 ![Smartfin](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/longboard-smartfin-logo_web1920x1335.jpg)
