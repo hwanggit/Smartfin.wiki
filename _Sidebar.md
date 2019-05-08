@@ -1,5 +1,5 @@
 + **Home**
-+ **About**
++ **[About](https://github.com/hwanggit/Smartfin/wiki/About)**
 + **Documentation**
    + **Abstract**
    + **Specification**
