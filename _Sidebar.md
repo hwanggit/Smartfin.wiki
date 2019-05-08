@@ -3,7 +3,7 @@
 + **Documentation**
    + **[Abstract](https://github.com/hwanggit/Smartfin/wiki/Abstract)**
    + **[Specification](https://github.com/hwanggit/Smartfin/wiki/Specification)**
-   + **[Milestone 1](https://github.com/hwanggit/Smartfin/wiki/Milestone1)**
+   + **[Milestone 1](https://github.com/hwanggit/Smartfin/wiki/Milestone\ 1)**
 + **[Schedule](https://github.com/hwanggit/Smartfin/wiki/Schedule)**
 + **[Solutions](https://github.com/hwanggit/Smartfin/wiki/Solutions)**
 + **[References](https://github.com/hwanggit/Smartfin/wiki/References)**
