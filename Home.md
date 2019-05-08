@@ -1,4 +1,6 @@
-## Welcome to the Smartfin wiki! [Visit Here](https://smartfin.org)
+## Welcome to the Smartfin wiki! 
+
+[Visit Here](https://smartfin.org)
 
 ![Smartfin](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/longboard-smartfin-logo_web1920x1335.jpg)
 
