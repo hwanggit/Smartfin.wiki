@@ -1,8 +1,8 @@
 + Home
 + About
 + Documentation
-- Abstract
-- Specification
-- Milestones
+++ Abstract
+++ Specification
+++ Milestones
 + Schedule
 + References
