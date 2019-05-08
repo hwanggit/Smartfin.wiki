@@ -1,5 +1,3 @@
-# Milestone 1 - Thursday May 9th 2019
-
 ## Experiment 1: Buoy Calibrator Controlled Experiment 
 
 The ride identification number for this experiment was 14888. This can be used to look up the “ride session” on the Smartfin website where you can download the data for your own analysis. Oceanographers at SIO let us use the CDIP buoy calibrator, and we got a really nice-looking sine wave for this experiment. 
