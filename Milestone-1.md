@@ -17,7 +17,7 @@ we got from the FFT of acceleration, in this case it was approx 0.16)
 
 ![image2](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image2.png)
 
-> Our algorithm produced the following results: a reported peak frequency of **0.159651669086** and a reported wave height of **1.74061502787**. Again, the actual expected value for peak frequency was 0.16 and for wave height was 1.8m. We calculate the percent error in the table below. 
+Our algorithm produced the following results: a reported peak frequency of **0.159651669086** and a reported wave height of **1.74061502787**. Again, the actual expected value for peak frequency was 0.16 and for wave height was 1.8m. We calculate the percent error in the table below. 
 
 ![table1](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/table1.png)
 
@@ -33,15 +33,13 @@ We can use a method of doubly integrating our vertical acceleration data to obta
 
 ### Analysis of Results
 
-> When analyzing near-perfect waves, our methodology for determining wave height and period closely matches what we expected. These experiments demonstrate that our methodologies are basically correct (<5% error) for each of these statistics in this best-case scenario. However, real world ocean data does not look exactly like the near-perfect data that we tested in this experiment, as exemplified by the image below. 
+When analyzing near-perfect waves, our methodology for determining wave height and period closely matches what we expected. These experiments demonstrate that our methodologies are basically correct (<5% error) for each of these statistics in this best-case scenario. However, real world ocean data does not look exactly like the near-perfect data that we tested in this experiment, as exemplified by the image below. 
 
 ![image4](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image4.png)
 
-> Since ocean waves will always have irregular waves due to fundamental variability on the sea surface [CDIP], we will have to calculate wave characteristics using statistical terms. For significant wave height, we will take the mean of the largest ⅓ of waves recorded during the sampling period. CDIP normally calculates these characteristics over a short-term period, for example, for one hour or less. The majority of CDIP’s parameters are calculated over a 30 minute time period. 
+Since ocean waves will always have irregular waves due to fundamental variability on the sea surface [CDIP], we will have to calculate wave characteristics using statistical terms. For significant wave height, we will take the mean of the largest ⅓ of waves recorded during the sampling period. CDIP normally calculates these characteristics over a short-term period, for example, for one hour or less. The majority of CDIP’s parameters are calculated over a 30 minute time period. 
 
 ## Experiment 2: Pool Displacement Controlled Experiment
-
-### Description
 
 The next test that we did was a controlled pool experiment in the UCSD Canyonview pool. This corresponds to ride ID number 14827 on the Smartfin website. Our experiment contained 3 sub-experiments, each with the Smartfin mounted onto a pole vertically. We simulated different wave heights by vertically displacing the Smartfin in the pool different distances and speeds. This was done to collect data in a controlled environment that more closely mirrored the type of data that we would expect to obtain from the ocean. We viewed the raw acceleration readings in a graph and then processed the data to get the resulting displacement as well as FFT. Notes for each of the sub-experiments are included below. 
 
