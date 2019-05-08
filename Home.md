@@ -1,6 +1,6 @@
 ## Welcome to the Smartfin wiki! 
 
-Note: Use the sidebar to visit documentation, schedule, milestones, and references!
+> Note: Use the sidebar to visit documentation, schedule, milestones, and references!
 
 [Visit Here](https://smartfin.org)
 
