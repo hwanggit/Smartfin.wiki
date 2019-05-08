@@ -1,5 +1,3 @@
-# Project Charter
-
 ## Overview
 
 Our main goal for this quarter is to generate accurate information about wave statistics using the Smartfin’s IMU data. The wave statistics that we are interested in generating include: significant wave height, peak period, and peak direction. The IMU consists of an accelerometer, gyroscope, and magnetometer. 
