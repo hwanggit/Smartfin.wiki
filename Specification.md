@@ -49,35 +49,32 @@ We will use our detailed project schedule (which appears in the last section, �
 
 This is included in the project schedule section of the wiki.
 
-# Project Development and Roles
+# Project Development
 
-## Writing code to orient the fin (Brendon) 
+## Brendon
 
-Used for determining the vertical axis of the fin in the water
+1. Writing code to orient the fin so as to determine the vertical axis of the fin in the water.
 
-## Writing code for filtering data better to remove oceanic noise (Brendon) 
+2. Writing code for filtering data better to remove oceanic noise. Currently we need to determine what is the best bypass filter to use.
 
-Currently we need to determine what is the best bypass filter to use
+## Jasmine 
 
-## Writing code for calculating wave frequency (Jasmine)
+1. Writing code for calculating wave frequency. We do this pretty well but still need to improve upon it. Sometimes, the peak frequency is not the actual frequency that we thought we would calculate (from our controlled tests). How do we find the “true” frequency in our generated signals? Do we need better filtering techniques for filtering out noise? 
 
-We do this pretty well but still need to improve upon it. Sometimes, the peak frequency is not the actual frequency that we thought we would calculate (from our controlled tests).
+## Samprith 
 
-+ How do we find the “true” frequency in our generated signals? 
-+ Do we need better filtering techniques for filtering out noise? 
+1. Writing code for calculating wave height.
+2. Using spectral analysis method and double integration method.
+3. A problem that we have had in the past is not having the correct units on the y-axis; we need to figure out how to calculate this correctly using each of the above methodologies.
 
-## Writing code for calculating wave height (Samprith) 
+## Howard
 
-1. Using spectral analysis method and double integration method.
-2. A problem that we have had in the past is not having the correct units on the y-axis; we need to figure out how to calculate this correctly using each of the above methodologies
+1. Writing code for calculating wave direction.
+2. Use spectral analysis/the wave energy density to determine direction of wave.
+3. Render models of IMU behaviour and motion to more accurately predict direction.
+4. Use magnetometer in conjunction with wave density.
 
-## Writing code for calculating wave direction (Howard) 
-
-1. Use spectral analysis/the wave energy density to determine direction of wave.
-2. Render models of IMU behaviour and motion to more accurately predict direction.
-3. Use magnetometer in conjunction with wave density.
-
-## Hardware/Software
+### Hardware/Software
 
 	In terms of hardware, we will be working exclusively with the Smartfin that has been developed by Scripps and handed out to surfers, mostly in the San Diego region but also in other parts of the world. We have a surfboard available for use for testing in the ocean (Jasmine’s longboard) as well as an extra fin that anyone on the team can borrow for testing within the lab. We shouldn’t need anything else to accomplish this project. For software, we will be coding in Python and using Jupyter notebooks as well as a shared Github repo in order to share all of our updated work with each other as well as Prof. Ryan Kastner and other students in the class at the end of the quarter. We will write up our documentation in our shared google drive folder.  
 
