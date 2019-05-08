@@ -14,9 +14,9 @@ Their goals for this quarter are the following:
 
 ***
 
-## 1. Determine the initial orientation of the Smartfin when it is powered on.
-## 2. Calculate the Wave height, frequency, and direction based on its orientation.
-## 3. Innovate new ways of tracking the geolocation of each Smartfin, and improve the robustness of data collection.
+1. [Determine the initial orientation of the Smartfin when it is powered on.]()
+2. [Calculate the Wave height, frequency, and direction based on its orientation.]()
+3. [Innovate new ways of tracking the geolocation of each Smartfin, and improve the robustness of data collection.]()
 
 More on these topics on the next pages...
 
