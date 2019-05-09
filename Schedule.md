@@ -1,5 +1,3 @@
-# Project Schedule
-
 <table>
   <tr>
     <td></td>
