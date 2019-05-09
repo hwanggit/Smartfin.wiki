@@ -99,7 +99,8 @@ When analyzing near-perfect waves, our methodology for determining wave height a
 
 ![image alt text](image_3.png)
 
-### Image 3. Theoretical perfect ocean waves (pictured above) and actual irregular ocean waves (pictured below). Source:* [https://cdip.ucsd.edu/m/documents/wave_measurement.html](https://cdip.ucsd.edu/m/documents/wave_measurement.html) 
+### Image 3. Theoretical perfect ocean waves (pictured above) and actual irregular ocean waves (pictured below). 
+Source: [https://cdip.ucsd.edu/m/documents/wave_measurement.html](https://cdip.ucsd.edu/m/documents/wave_measurement.html) 
 
 Since ocean waves will always have irregular waves due to fundamental variability on the sea surface [CDIP], we will have to calculate wave characteristics using statistical terms. For significant wave height, we will take the mean of the largest ⅓ of waves recorded during the sampling period. CDIP normally calculates these characteristics over a short-term period, for example, for one hour or less. The majority of CDIP’s parameters are calculated over a 30 minute time period. 
 
@@ -109,11 +110,11 @@ The next test that we did was a controlled pool experiment in the UCSD Canyonvie
 
 We **collected data at a sampling rate of 30Hz** for each experiment. 
 
-The** first controlled experiment** that we did was creating a sinusoidal wave with a t**otal vertical displacement of 1.8m (amplitude of 0.9m)** and** period of 6 seconds (corresponding to a frequency of 0.16Hz). **
+The **first controlled experiment** that we did was creating a sinusoidal wave with a t**otal vertical displacement of 1.8m (amplitude of 0.9m)** and** period of 6 seconds (corresponding to a frequency of 0.16Hz).**
 
-The** second controlled experiment** that we did was creating a wave with a t**otal vertical displacement of 1.5m (amplitude of 0.75m)** and** period of 4 seconds (corresponding to a frequency of 0.25Hz).**
+The **second controlled experiment** that we did was creating a wave with a t**otal vertical displacement of 1.5m (amplitude of 0.75m)** and** period of 4 seconds (corresponding to a frequency of 0.25Hz).**
 
-The** third controlled experiment** that we did was creating al wave with a t**otal vertical displacement of 0.9m (amplitude of 0.45m)** and** period of 2 seconds (corresponding to a frequency of 0.5Hz).**
+The **third controlled experiment** that we did was creating al wave with a t**otal vertical displacement of 0.9m (amplitude of 0.45m) **and** period of 2 seconds (corresponding to a frequency of 0.5Hz).**
 
 ![image alt text](image_4.png)
 
