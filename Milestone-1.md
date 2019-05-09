@@ -2,7 +2,7 @@
 
 The ride identification number for this experiment was 14888. This can be used to look up the "ride session" on the Smartfin website where you can download the data for your own analysis. Oceanographers at SIO let us use the CDIP buoy calibrator, and we got a really nice-looking sine wave for this experiment. 
 
-Data was recorded at a **sampling rate of** **5 Hz**, and the buoy calibrator was set to generate "waves" with a **6.25 second period, corresponding to a peak frequency at 0.16 Hz**. The **vertical displacement (or “wave height”) was set to be 1.8m**.
+> Data was recorded at a **sampling rate of** **5 Hz**, and the buoy calibrator was set to generate "waves" with a **6.25 second period, corresponding to a peak frequency at 0.16 Hz**. The **vertical displacement (or “wave height”) was set to be 1.8m**.
 
 ![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image_0.png)
 
@@ -26,7 +26,7 @@ Data was recorded at a **sampling rate of** **5 Hz**, and the buoy calibrator wa
 
 ### Image 2. Graph of vertical displacement in the frequency domain, produced from the buoy calibrator experiment.
 
-Our algorithm produced the following results: a reported peak frequency of 0.159651669086 and a reported wave height of 1.74061502787. Again, the actual expected value for peak frequency was 0.16 and for wave height was 1.8m. We calculate the percent error in the table below. 
+> Our algorithm produced the following results: a reported peak frequency of 0.159651669086 and a reported wave height of 1.74061502787. Again, the actual expected value for peak frequency was 0.16 and for wave height was 1.8m. We calculate the percent error in the table below. 
 
 ### Table 1. Determining Peak Frequency and Wave Height Using Spectral Analysis on IMU Data
 
@@ -91,7 +91,7 @@ We can use a method of doubly integrating our vertical acceleration data to obta
   </tr>
 </table>
 
-In this experiment, we see that our double integration wave analysis performs similarly to our spectral analysis when determining wave height. 
+> In this experiment, we see that our double integration wave analysis performs similarly to our spectral analysis when determining wave height. 
 
 ## Analysis of Results: 
 
@@ -102,19 +102,19 @@ When analyzing near-perfect waves, our methodology for determining wave height a
 ### Image 3. Theoretical perfect ocean waves (pictured above) and actual irregular ocean waves (pictured below). 
 Source: [https://cdip.ucsd.edu/m/documents/wave_measurement.html](https://cdip.ucsd.edu/m/documents/wave_measurement.html) 
 
-Since ocean waves will always have irregular waves due to fundamental variability on the sea surface [CDIP], we will have to calculate wave characteristics using statistical terms. For significant wave height, we will take the mean of the largest ⅓ of waves recorded during the sampling period. CDIP normally calculates these characteristics over a short-term period, for example, for one hour or less. The majority of CDIP’s parameters are calculated over a 30 minute time period. 
+> Since ocean waves will always have irregular waves due to fundamental variability on the sea surface [CDIP], we will have to calculate wave characteristics using statistical terms. For significant wave height, we will take the mean of the largest ⅓ of waves recorded during the sampling period. CDIP normally calculates these characteristics over a short-term period, for example, for one hour or less. The majority of CDIP’s parameters are calculated over a 30 minute time period. 
 
 # Experiment 2: Pool Displacement Controlled Experiment
 
 The next test that we did was a controlled pool experiment in the UCSD Canyonview pool. This corresponds to ride ID number 14827 on the Smartfin website. Our experiment contained 3 sub-experiments, each with the Smartfin mounted onto a pole vertically. We simulated different wave heights by vertically displacing the Smartfin in the pool different distances and speeds. This was done to collect data in a controlled environment that more closely mirrored the type of data that we would expect to obtain from the ocean. We viewed the raw acceleration readings in a graph and then processed the data to get the resulting displacement as well as FFT. Notes for each of the sub-experiments are included below. 
 
-We **collected data at a sampling rate of 30Hz** for each experiment. 
+> We **collected data at a sampling rate of 30Hz** for each experiment. 
 
-The **first controlled experiment** that we did was creating a sinusoidal wave with a t**otal vertical displacement of 1.8m (amplitude of 0.9m)** and** period of 6 seconds (corresponding to a frequency of 0.16Hz).**
+> The **first controlled experiment** that we did was creating a sinusoidal wave with a t**otal vertical displacement of 1.8m (amplitude of 0.9m)** and** period of 6 seconds (corresponding to a frequency of 0.16Hz).**
 
-The **second controlled experiment** that we did was creating a wave with a t**otal vertical displacement of 1.5m (amplitude of 0.75m)** and** period of 4 seconds (corresponding to a frequency of 0.25Hz).**
+> The **second controlled experiment** that we did was creating a wave with a t**otal vertical displacement of 1.5m (amplitude of 0.75m)** and** period of 4 seconds (corresponding to a frequency of 0.25Hz).**
 
-The **third controlled experiment** that we did was creating al wave with a t**otal vertical displacement of 0.9m (amplitude of 0.45m) **and** period of 2 seconds (corresponding to a frequency of 0.5Hz).**
+> The **third controlled experiment** that we did was creating al wave with a t**otal vertical displacement of 0.9m (amplitude of 0.45m) **and** period of 2 seconds (corresponding to a frequency of 0.5Hz).**
 
 ![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image_4.png)
 
