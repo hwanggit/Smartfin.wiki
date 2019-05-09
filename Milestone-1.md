@@ -1,8 +1,4 @@
-**Milestone #1: **
-
-**Experiment 1: Buoy Calibrator Controlled Experiment **
-
-Description:
+# Experiment 1: Buoy Calibrator Controlled Experiment
 
 The ride identification number for this experiment was 14888. This can be used to look up the "ride session" on the Smartfin website where you can download the data for your own analysis. Oceanographers at SIO let us use the CDIP buoy calibrator, and we got a really nice-looking sine wave for this experiment. 
 
@@ -10,9 +6,9 @@ Data was recorded at a **sampling rate of** **5 Hz**, and the buoy calibrator wa
 
 ![image alt text](image_0.png)
 
-*Image 1. A portion of the acceleration in the vertical direction obtained from the buoy calibrator experiment. *
+### Image 1. A portion of the acceleration in the vertical direction obtained from the buoy calibrator experiment.
 
-**Spectral Analysis:**
+## Spectral Analysis:
 
 * (All included in cell 10): 
 
@@ -28,11 +24,11 @@ Data was recorded at a **sampling rate of** **5 Hz**, and the buoy calibrator wa
 
 ![image alt text](image_1.png)
 
-*Image 2. Graph of vertical displacement in the frequency domain, produced from the buoy calibrator experiment. *
+### Image 2. Graph of vertical displacement in the frequency domain, produced from the buoy calibrator experiment.
 
-	Our algorithm produced the following results: a reported peak frequency of 0.159651669086 and a reported wave height of 1.74061502787. Again, the actual expected value for peak frequency was 0.16 and for wave height was 1.8m. We calculate the percent error in the table below. 
+Our algorithm produced the following results: a reported peak frequency of 0.159651669086 and a reported wave height of 1.74061502787. Again, the actual expected value for peak frequency was 0.16 and for wave height was 1.8m. We calculate the percent error in the table below. 
 
-Table 1. Determining Peak Frequency and Wave Height Using Spectral Analysis on IMU Data
+### Table 1. Determining Peak Frequency and Wave Height Using Spectral Analysis on IMU Data
 
 <table>
   <tr>
@@ -62,18 +58,15 @@ Table 1. Determining Peak Frequency and Wave Height Using Spectral Analysis on I
   </tr>
 </table>
 
+## Double Integration Wave Train Analysis
 
-**Double Integration Wave Train Analysis**
-
-**Description: **
-
-**	**We can use a method of doubly integrating our vertical acceleration data to obtain vertical displacement data. We can then use this data to determine significant wave height. Significant wave height is a statistical measurement for determining wave height from irregular waves; it is calculated as the mean of the largest one third, or 33%, of all waves. 
+We can use a method of doubly integrating our vertical acceleration data to obtain vertical displacement data. We can then use this data to determine significant wave height. Significant wave height is a statistical measurement for determining wave height from irregular waves; it is calculated as the mean of the largest one third, or 33%, of all waves. 
 
 ![image alt text](image_2.png)
 
-*Image 4. Using a peak picking algorithm to determine the largest 1/3 of wave heights.*
+### Image 4. Using a peak picking algorithm to determine the largest 1/3 of wave heights.
 
-Table 2. Determining Significant Wave Height Using Double Integration on IMU Data
+### Table 2. Determining Significant Wave Height Using Double Integration on IMU Data
 
 <table>
   <tr>
@@ -98,22 +91,19 @@ Table 2. Determining Significant Wave Height Using Double Integration on IMU Dat
   </tr>
 </table>
 
+In this experiment, we see that our double integration wave analysis performs similarly to our spectral analysis when determining wave height. 
 
-**	**In this experiment, we see that our double integration wave analysis performs similarly to our spectral analysis when determining wave height. 
-
-**Analysis of Results: **
+## Analysis of Results: 
 
 When analyzing near-perfect waves, our methodology for determining wave height and period closely matches what we expected. These experiments demonstrate that our methodologies are basically correct (<5% error) for each of these statistics in this best-case scenario. However, real world ocean data does not look exactly like the near-perfect data that we tested in this experiment, as exemplified by the image below. 
 
 ![image alt text](image_3.png)
 
-*Image 3. Theoretical perfect ocean waves (pictured above) and actual irregular ocean waves (pictured below). Source:* [https://cdip.ucsd.edu/m/documents/wave_measurement.html](https://cdip.ucsd.edu/m/documents/wave_measurement.html) 
+### Image 3. Theoretical perfect ocean waves (pictured above) and actual irregular ocean waves (pictured below). Source:* [https://cdip.ucsd.edu/m/documents/wave_measurement.html](https://cdip.ucsd.edu/m/documents/wave_measurement.html) 
 
 Since ocean waves will always have irregular waves due to fundamental variability on the sea surface [CDIP], we will have to calculate wave characteristics using statistical terms. For significant wave height, we will take the mean of the largest ⅓ of waves recorded during the sampling period. CDIP normally calculates these characteristics over a short-term period, for example, for one hour or less. The majority of CDIP’s parameters are calculated over a 30 minute time period. 
 
-**Experiment 2: Pool Displacement Controlled Experiment**
-
-Description:
+# Experiment 2: Pool Displacement Controlled Experiment
 
 The next test that we did was a controlled pool experiment in the UCSD Canyonview pool. This corresponds to ride ID number 14827 on the Smartfin website. Our experiment contained 3 sub-experiments, each with the Smartfin mounted onto a pole vertically. We simulated different wave heights by vertically displacing the Smartfin in the pool different distances and speeds. This was done to collect data in a controlled environment that more closely mirrored the type of data that we would expect to obtain from the ocean. We viewed the raw acceleration readings in a graph and then processed the data to get the resulting displacement as well as FFT. Notes for each of the sub-experiments are included below. 
 
@@ -127,21 +117,19 @@ The** third controlled experiment** that we did was creating al wave with a t**o
 
 ![image alt text](image_4.png)
 
-*Image 4. Vertical Acceleration vs. time for each of the controlled pool sub-experiments.*
+### Image 4. Vertical Acceleration vs. time for each of the controlled pool sub-experiments.
 
-**Spectral Analysis: **
+## Double Integration Wave Train Analysis
 
-**Double Integration Wave Train Analysis**
-
-**	**After doubly integrating, detrending, and filtering the results of each integration step, we obtain the following graphs of Vertical displacement vs. Time for each of the sub-experiments. 
+After doubly integrating, detrending, and filtering the results of each integration step, we obtain the following graphs of Vertical displacement vs. Time for each of the sub-experiments. 
 
 ![image alt text](image_5.png)![image alt text](image_6.png)![image alt text](image_7.png)
 
-*Image 5. Vertical Displacement vs. Time graphs produced from original vertical accelerations for each sub-experiment.*
+### Image 5. Vertical Displacement vs. Time graphs produced from original vertical accelerations for each sub-experiment.
 
 Again, we can view the wave heights that were produced in order to analyze our standard error in calculating the significant wave height using each of these methods. 
 
-Table 3. Standard error calculated from each controlled pool experiment. 
+### Table 3. Standard error calculated from each controlled pool experiment. 
 
 <table>
   <tr>
@@ -170,9 +158,6 @@ Table 3. Standard error calculated from each controlled pool experiment.
   </tr>
 </table>
 
+# Experiment 3: Real World Ocean Experiment
 
-**Experiment 3: Real World Ocean Experiment**
-
-Description:
-
-	In order to determine how our methodology would perform in an actual real world setting, we had a surfer float in the ocean on their surfboard. We then calculated the significant wave height from that data, and attempted to compare it against CDIP data taken from the same day.
+In order to determine how our methodology would perform in an actual real world setting, we had a surfer float in the ocean on their surfboard. We then calculated the significant wave height from that data, and attempted to compare it against CDIP data taken from the same day.
