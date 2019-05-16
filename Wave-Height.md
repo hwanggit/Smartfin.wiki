@@ -1,4 +1,4 @@
-# Method for Wave Height Frequency
+# Method for Wave Height & Frequency
 
 By Brendon and Jasmine
 
