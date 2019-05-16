@@ -1,5 +1,3 @@
-# Method for Wave Height/Frequency
-
 By Brendon and Jasmine
 
 ## Experiment 1: Buoy Calibrator
