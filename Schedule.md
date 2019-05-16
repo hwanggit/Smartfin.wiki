@@ -143,3 +143,18 @@ Written Report of Test Results</td>
     <td>Jasmine, Brendon, Howard, Samprith</td>
   </tr>
 </table>
+
+
+**Class deliverables with no scheduled due date yet: **
+
+[Project Webpresence ](http://kastner.ucsd.edu/ryan/cse145/project-webpage/)(we will finish setting this up Week 3-4) → Wiki: Howard 
+
+[Milestone Report ](http://kastner.ucsd.edu/ryan/cse145/milestone-report/)(we will have this written Week 6) 
+
+[Final Oral Presentation ](http://kastner.ucsd.edu/ryan/cse145/final-oral-presentations/)(we will have this done by week 8-10)
+
+[Final Project Video ](http://kastner.ucsd.edu/ryan/cse145/final-project-video/)(we will have this done by week 8-10)
+
+[Final Report ](http://kastner.ucsd.edu/ryan/cse145/final-report/)(Week 10-11)
+
+[Group Evaluation](http://kastner.ucsd.edu/ryan/cse145/group-evaluation/) (Week 10-11)
