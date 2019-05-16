@@ -1,4 +1,6 @@
-# Method for Wave Height/Frequency (Brendon and Jasmine)
+# Method for Wave Height/Frequency
+
+By Brendon and Jasmine
 
 ## Experiment 1: Buoy Calibrator
 
