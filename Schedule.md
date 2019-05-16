@@ -1,3 +1,5 @@
+> Note: "We updated our project schedule from what we had in our project specification in order to make it more detailed and to give each member of the team ownership of the subproject that they are responsible for."
+
 <table>
   <tr>
     <td></td>
