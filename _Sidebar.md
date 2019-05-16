@@ -4,6 +4,9 @@
    + **[Abstract](https://github.com/hwanggit/Smartfin/wiki/Abstract)**
    + **[Specification](https://github.com/hwanggit/Smartfin/wiki/Specification)**
    + **[Milestone - 05/09](https://github.com/hwanggit/Smartfin/wiki/Milestone-1)**
+      + **[Brendon and Jasmine](https://github.com/hwanggit/Smartfin/wiki/Brendon&Jasmine)**
+      + **[Samprith](https://github.com/hwanggit/Smartfin/wiki/Dead-Reckoning)**
+      + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction)**
 + **[Schedule](https://github.com/hwanggit/Smartfin/wiki/Schedule)**
 + **[Solutions](https://github.com/hwanggit/Smartfin/wiki/Solutions)**
 + **[References](https://github.com/hwanggit/Smartfin/wiki/References)**
