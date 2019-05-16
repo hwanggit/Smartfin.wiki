@@ -1603,19 +1603,19 @@ plt.show()
 
 ### Figure 1: Visual concept of multiple Smartfins
 
-![smartfins](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/Screen%20Shot%202019-05-09%20at%2011.46.17%20AM.png)
+![smartfins](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-09%20at%2011.46.17%20AM.png)
 
 As displayed in the diagram, the method for determining peak wave direction is to pool all the data from each of these Smartfins so that we can conduct a cumulative spectral analysis. This means instead of generating a frequency graph for a single ride, we will generate multiple graphs that represents the data for all the Smartfins, and then analyze the frequency transitions between close-by Smartfins. 
 
 ### Figure 2: Density-Frequency spectrum for each Smartfin
 
-![smartfins](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/Screen%20Shot%202019-05-09%20at%2011.27.33%20AM.png)
+![smartfins](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-09%20at%2011.27.33%20AM.png)
 
 As the graph suggests, the only difference between this frequency graph and the one used to determine wave height is the parameter wave density, which is essentially the average acceleration per unit of frequency. It represents the energy density per wave unit. Overall, we can compare each frequency graph side-by-side to see how the wave behaves when it starts from one Smartfin and reaches the next. Using this data, we can generalize the directional propagation and behaviour of the waves in the region covered by all the Smartfins. The projected result of my method can be visualized below:
 
 ### Figure 3: Projected result of multiple tests
 
-![smartfins](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/Screen%20Shot%202019-05-09%20at%2011.36.58%20AM.png)
+![smartfins](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-09%20at%2011.36.58%20AM.png)
 
 ## Pros and Cons
 
