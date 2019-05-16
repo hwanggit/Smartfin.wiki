@@ -1,3 +1,3 @@
-+ [Determine the initial orientation of the Smartfin when it is powered on.](https://github.com/hwanggit/Smartfin/wiki/Solutions)
-+ [Calculate the wave height, period, frequency, and direction based on orientation.](https://github.com/hwanggit/Smartfin/wiki/Solutions)
-+ [Improve the robustness and correctness of data collection through filtering.](https://github.com/hwanggit/Smartfin/wiki/Solutions)
+# [Method for Wave Height/Frequency](https://github.com/hwanggit/Smartfin/wiki/Solutions)
+# [Method for Dead Reckoning] (https://github.com/hwanggit/Smartfin/wiki/Solutions)
+# [Method for Wave Direction](https://github.com/hwanggit/Smartfin/wiki/Solutions)
