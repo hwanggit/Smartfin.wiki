@@ -1,4 +1,4 @@
-# Method for Wave Height (Brendon Ho)
+# Method for Wave Height/Frequency (Brendon and Jasmine)
 
 ## Experiment 1: Buoy Calibrator
 
@@ -198,7 +198,7 @@ Here, we see that we often overestimate the actual wave height when computing si
 
 In order to determine how our methodology would perform in an actual real world setting, we had a surfer float in the ocean on their surfboard. We then calculated the significant wave height from that data, and attempted to compare it against CDIP data taken from the same day.
 
-# Method for Wave Displacement (Samprith)
+# Method for Dead Reckoning (Samprith)
 TBD
 
 # Method for Wave Direction (Howard Wang)
