@@ -22,7 +22,7 @@ The ride identification number for this experiment was 14888. This can be used t
 
     * Step 5: Multiply the FFT of acceleration signal by 1/w^2 where w = 2*pi*f (f is the peak frequency that we got from the FFT of acceleration, in this case it was approx 0.16)
 
-![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image_1.png)
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_1.png)
 
 ### Image 2. Graph of vertical displacement in the frequency domain, produced from the buoy calibrator experiment.
 
@@ -62,7 +62,7 @@ The ride identification number for this experiment was 14888. This can be used t
 
 We can use a method of doubly integrating our vertical acceleration data to obtain vertical displacement data. We can then use this data to determine significant wave height. Significant wave height is a statistical measurement for determining wave height from irregular waves; it is calculated as the mean of the largest one third, or 33%, of all waves. 
 
-![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image_2.png)
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_2.png)
 
 ### Image 4. Using a peak picking algorithm to determine the largest 1/3 of wave heights.
 
@@ -97,7 +97,7 @@ We can use a method of doubly integrating our vertical acceleration data to obta
 
 When analyzing near-perfect waves, our methodology for determining wave height and period closely matches what we expected. These experiments demonstrate that our methodologies are basically correct (<5% error) for each of these statistics in this best-case scenario. However, real world ocean data does not look exactly like the near-perfect data that we tested in this experiment, as exemplified by the image below. 
 
-![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image_3.png)
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_3.png)
 
 ### Image 3. Theoretical perfect ocean waves (pictured above) and actual irregular ocean waves (pictured below). 
 Source: [https://cdip.ucsd.edu/m/documents/wave_measurement.html](https://cdip.ucsd.edu/m/documents/wave_measurement.html) 
@@ -116,7 +116,7 @@ The next test that we did was a controlled pool experiment in the UCSD Canyonvie
 
 > The **third controlled experiment** that we did was creating al wave with a t**otal vertical displacement of 0.9m (amplitude of 0.45m) **and** period of 2 seconds (corresponding to a frequency of 0.5Hz).**
 
-![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image_4.png)
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_4.png)
 
 ### Image 4. Vertical Acceleration vs. time for each of the controlled pool sub-experiments.
 
@@ -124,7 +124,7 @@ The next test that we did was a controlled pool experiment in the UCSD Canyonvie
 
 After doubly integrating, detrending, and filtering the results of each integration step, we obtain the following graphs of Vertical displacement vs. Time for each of the sub-experiments. 
 
-![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image_5.png)![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image_6.png)![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image_7.png)
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_5.png)![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_6.png)![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_7.png)
 
 ### Image 5. Vertical Displacement vs. Time graphs produced from original vertical accelerations for each sub-experiment.
 
