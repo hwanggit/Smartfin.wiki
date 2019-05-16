@@ -4,7 +4,7 @@ The ride identification number for this experiment was 14888. This can be used t
 
 > Data was recorded at a **sampling rate of** **5 Hz**, and the buoy calibrator was set to generate "waves" with a **6.25 second period, corresponding to a peak frequency at 0.16 Hz**. The **vertical displacement (or “wave height”) was set to be 1.8m**.
 
-![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Presentation_Screenshots/image1.png)
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image1.png)
 
 ### Image 1. A portion of the acceleration in the vertical direction obtained from the buoy calibrator experiment.
 
