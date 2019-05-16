@@ -1,3 +1,7 @@
+# Method for Wave Height (Brendon Ho)
+TBD
+# Method for Wave Displacement (Samprith)
+TBD
 # Method for Wave Direction (Howard Wang)
 > _"The method I came up with to calculate and determine the direction of waves in the general surf region can be described simply as a physical analysis of the overall movement of the Smartfin, currently using buoy calibrated data for controlled behaviour. Basically, the movement of the Smartfin emulates the movement of the waves."_ - Howard Wang
 
