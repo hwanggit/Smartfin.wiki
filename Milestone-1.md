@@ -120,6 +120,8 @@ The next test that we did was a controlled pool experiment in the UCSD Canyonvie
 
 ### Image 4. Vertical Acceleration vs. time for each of the controlled pool sub-experiments.
 
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-16%20at%2011.55.27%20AM.png)
+
 ## Double Integration Wave Train Analysis
 
 After doubly integrating, detrending, and filtering the results of each integration step, we obtain the following graphs of Vertical displacement vs. Time for each of the sub-experiments. 
