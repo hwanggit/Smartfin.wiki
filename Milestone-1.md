@@ -137,25 +137,25 @@ Again, we can view the wave heights that were produced in order to analyze our s
     <td></td>
     <td>Actual Wave Height [m]</td>
     <td>Calculated Wave Height [m] </td>
-    <td>Standard Error % </td>
+    <td>Standard Error </td>
   </tr>
   <tr>
     <td>Experiment #1</td>
     <td>1.8</td>
-    <td></td>
-    <td></td>
+    <td>2.0632722103091106</td>
+    <td>0.1462633906</td>
   </tr>
   <tr>
     <td>Experiment #2</td>
     <td>1.5</td>
-    <td></td>
-    <td></td>
+    <td>2.0850691485538615</td>
+    <td>0.39004609903</td>
   </tr>
   <tr>
     <td>Experiment #3</td>
     <td>0.9</td>
-    <td></td>
-    <td></td>
+    <td>0.8514080931935583</td>
+    <td>0.05399100756</td>
   </tr>
 </table>
 
