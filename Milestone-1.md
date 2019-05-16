@@ -163,6 +163,34 @@ Again, we can view the wave heights that were produced in order to analyze our s
 
 Here, we see that we often overestimate the actual wave height when computing significant wave height. However, because significant wave height is a statistical measure that takes into account only the top 33% of waves, this is to be expected. In particular, it seems like we have a great standard error for our second experiment; this is because of the unexpected large wave that we see in the middle of the graph. Because we were only sampling waves for a short period of time, this wave dominates our series. When we take more waves into consideration, for example looking at the top 50% of waves rather than the top 33% of waves (to account for errors in the manual creation of our waves), these errors drop significantly. The following table demonstrates the standard error present in this new wave height metric, which can be compared to the previous significant wave height metric. 
 
+### Table 4. Standard error calculated from wave height in each controlled pool experiment. 
+
+<table>
+  <tr>
+    <td></td>
+    <td>Actual Wave Height [m]</td>
+    <td>Calculated Wave Height [m] </td>
+    <td>Standard Error </td>
+  </tr>
+  <tr>
+    <td>Experiment #1</td>
+    <td>1.8</td>
+    <td>1.9848564307387153</td>
+    <td>0.10269801707</td>
+  </tr>
+  <tr>
+    <td>Experiment #2</td>
+    <td>1.5</td>
+    <td>1.619954942662752</td>
+    <td>0.07996996177</td>
+  </tr>
+  <tr>
+    <td>Experiment #3</td>
+    <td>0.9</td>
+    <td>0.8514080931935583</td>
+    <td>0.05399100756</td>
+  </tr>
+</table>
 
 # Experiment 3: Real World Ocean Experiment
 
