@@ -1599,21 +1599,6 @@ plt.show()
 
 
 
-```python
-
-```
-
-
-```python
-
-```
-
-
-```python
-
-```
-
-
 # Method 2 (Currently Not feasible)
 
 ### Figure 1: Visual concept of multiple Smartfins
