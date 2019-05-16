@@ -6,7 +6,7 @@ The ride identification number for this experiment was 14888. This can be used t
 
 ![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image1.png)
 
-### Image 1. A portion of the acceleration in the vertical direction obtained from the buoy calibrator experiment.
+Image 1. A portion of the acceleration in the vertical direction obtained from the buoy calibrator experiment.
 
 ## Spectral Analysis:
 
@@ -24,7 +24,7 @@ The ride identification number for this experiment was 14888. This can be used t
 
 ![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_1.png)
 
-### Image 2. Graph of vertical displacement in the frequency domain, produced from the buoy calibrator experiment.
+Image 2. Graph of vertical displacement in the frequency domain, produced from the buoy calibrator experiment.
 
 > Our algorithm produced the following results: a reported peak frequency of 0.159651669086 and a reported wave height of 1.74061502787. Again, the actual expected value for peak frequency was 0.16 and for wave height was 1.8m. We calculate the percent error in the table below. 
 
@@ -64,7 +64,7 @@ We can use a method of doubly integrating our vertical acceleration data to obta
 
 ![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_2.png)
 
-### Image 4. Using a peak picking algorithm to determine the largest 1/3 of wave heights.
+Image 3. Using a peak picking algorithm to determine the largest 1/3 of wave heights.
 
 ### Table 2. Determining Significant Wave Height Using Double Integration on IMU Data
 
@@ -99,7 +99,7 @@ When analyzing near-perfect waves, our methodology for determining wave height a
 
 ![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_3.png)
 
-### Image 3. Theoretical perfect ocean waves (pictured above) and actual irregular ocean waves (pictured below). 
+Image 4. Theoretical perfect ocean waves (pictured above) and actual irregular ocean waves (pictured below). 
 Source: [https://cdip.ucsd.edu/m/documents/wave_measurement.html](https://cdip.ucsd.edu/m/documents/wave_measurement.html) 
 
 > Since ocean waves will always have irregular waves due to fundamental variability on the sea surface [CDIP], we will have to calculate wave characteristics using statistical terms. For significant wave height, we will take the mean of the largest ⅓ of waves recorded during the sampling period. CDIP normally calculates these characteristics over a short-term period, for example, for one hour or less. The majority of CDIP’s parameters are calculated over a 30 minute time period. 
@@ -118,17 +118,15 @@ The next test that we did was a controlled pool experiment in the UCSD Canyonvie
 
 ![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_4.png)
 
-### Image 4. Vertical Acceleration vs. time for each of the controlled pool sub-experiments.
-
 ![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-16%20at%2011.55.27%20AM.png)
+
+Image 4. Vertical Acceleration vs. time for each of the controlled pool sub-experiments.
 
 ## Double Integration Wave Train Analysis
 
 After doubly integrating, detrending, and filtering the results of each integration step, we obtain the following graphs of Vertical displacement vs. Time for each of the sub-experiments. 
 
-![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_5.png)![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_6.png)![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/image_7.png)
-
-### Image 5. Vertical Displacement vs. Time graphs produced from original vertical accelerations for each sub-experiment.
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-16%20at%2011.56.58%20AM.png)
 
 Again, we can view the wave heights that were produced in order to analyze our standard error in calculating the significant wave height using each of these methods. 
 
