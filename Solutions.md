@@ -1,5 +1,10 @@
 # Method for Wave Direction (Howard Wang)
-> _"The method I came up with to calculate and determine the direction of waves in the general surf region can be described simply as, a spectral analysis of data accumulated from multiple Smartfin devices in a targeted region of study. Much like the method to determine significant wave height, wave direction is calculated by determining the peak frequency of a wave energy density graph and using that value as the reference for peak wave direction in the region."_ - Howard Wang
+> _"The method I came up with to calculate and determine the direction of waves in the general surf region can be described simply as a physical analysis of the overall movement of the Smartfin, currently using buoy calibrated data for controlled behaviour. Basically, the movement of the Smartfin emulates the movement of the waves."_ - Howard Wang
+
+# Method 1 (Controlled)
+
+
+# Method 2 (Currently Not feasible)
 
 ### Figure 1: Visual concept of multiple Smartfins
 
