@@ -8,5 +8,5 @@
       + **[Samprith](https://github.com/hwanggit/Smartfin/wiki/Dead-Reckoning)**
       + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction)**
 + **[Schedule](https://github.com/hwanggit/Smartfin/wiki/Schedule)**
-+ **[Solutions](https://github.com/hwanggit/Smartfin/wiki/Solutions)**
++ **[Solutions](https://github.com/hwanggit/Smartfin/wiki/Solutions-(So-far)**
 + **[References](https://github.com/hwanggit/Smartfin/wiki/References)**
