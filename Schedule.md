@@ -47,101 +47,114 @@
   </tr>
   <tr>
     <td>Week 4 Tues.</td>
-    <td>Start Coding (notes below) </td>
     <td>Smartfin Team Meeting Update</td>
+    <td>Refactoring code:
+Jasmine - Peak Frequency
+Brendon - Filtering
+Samprith - Wave Height
+Howard - Wave Direction</td>
     <td>Jasmine, Brendon, Howard, Samprith</td>
   </tr>
   <tr>
     <td>Week 4 Thurs.</td>
-    <td>Copy/paste what you need from the Github repo but re-code anything you don’t understand or doesn’t seem correct because we need to ensure methodology is correct.</td>
+    <td>Refactoring code</td>
     <td>Oral Project Update Presentation </td>
     <td>Howard and Brendon</td>
   </tr>
   <tr>
     <td>Week 5 Tues.</td>
-    <td>More Coding (notes below)
+    <td>Wave Direction Methodology
 </td>
-    <td>Finish Orienting, Filtering, Frequency Code
+    <td>Write-up detailing methodology and how Smartfin team will calculate wave direction
 </td>
-    <td>Orient, Filter: Brendon
-Freq: Jasmine</td>
+    <td>Howard</td>
   </tr>
   <tr>
     <td>Week 5 Thurs.</td>
-    <td>By the end of the week we want fully functioning code that can be used. </td>
-    <td>Finish Wave Height, Direction Code</td>
-    <td>Wave Height: Samprith
-Direction: Howard</td>
+    <td>IMU Dead Reckoning</td>
+    <td>Write-up detailing IMU Dead Reckoning, visualization of GPS points mapping out surf session</td>
+    <td>Samprith</td>
   </tr>
   <tr>
     <td>Week 6 Tues.</td>
-    <td>Milestone #1: Testing in Controlled Environments </td>
-    <td>Testing Controlled Environment Data
+    <td>Milestone #1: Robust Data Processing Framework based on controlled Experiments</td>
+    <td>(1) Refactored controlled test code,
+(2) Wave direction methodology, 
+(3) IMU Dead Reckoning attempt #1, (4) Write down roadblocks with Orientation code
+
 </td>
-    <td>TBD</td>
+    <td>(1) Jasmine
+(2) Howard
+(3) Samprith
+(4) Brendon
+</td>
   </tr>
   <tr>
     <td>Week 6 Thurs.
 </td>
-    <td>Milestone #1: Testing in Controlled Environments
-(continued) </td>
+    <td>Milestone #1 (same as above)</td>
     <td>Milestone Report: 
-Written Report of Test Results</td>
+Written Report of Test Results
+</td>
     <td>Jasmine, Brendon, Howard, Samprith</td>
   </tr>
   <tr>
     <td>Week 7 Tues.</td>
-    <td>More Coding (notes below)
+    <td>Collect more data
 </td>
-    <td>Fix Orientation, Filtering, Frequency Code
+    <td>Jasmine - Collect data from floating Smartfin near CDIP buoy
 </td>
-    <td>Jasmine, Brendon, </td>
+    <td>Jasmine</td>
   </tr>
   <tr>
     <td>Week 7 Thurs.
 </td>
-    <td>Fix bugs/errors, make code more robust for noisier dataset. </td>
-    <td>Fix Wave Height, Direction Code</td>
-    <td>Howard, Samprith</td>
+    <td>Fix bugs to create more robust data processing framework based on new real world ocean data </td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Week 8 Tues.</td>
-    <td>Milestone #2: Testing in Real Ocean Environment </td>
-    <td>Testing Real Ocean Environment Data</td>
-    <td>Jasmine</td>
+    <td>Fix bugs to create more robust data processing framework based on new real world ocean data</td>
+    <td>Jasmine - Analysis of floating data using milestone #1 framework
+Brendon - Fix Orientation code bugs
+Howard - Wave Direction Code
+Samprith - “Dead Reckoning” attempt #2, fix errors in unit conversion
+</td>
+    <td>Jasmine, Brendon, Howard, Samprith </td>
   </tr>
   <tr>
     <td>Week 8  Thurs.
 </td>
-    <td>Milestone #2: Testing in Real Ocean Environment (continued)</td>
-    <td>Written Report of Test Results</td>
+    <td>Milestone #2: Robust Data Processing Framework based on controlled Experiments</td>
+    <td>Rough Draft Written Report of Milestone #2 (each team member working on above goals) </td>
     <td>Jasmine, Brendon, Howard, Samprith</td>
   </tr>
   <tr>
-    <td>Week 9 Tues.</td>
-    <td>More Coding: Fix bugs/errors, make code more robust for noisier dataset. 
+    <td>Milestone #2: Robust Data Processing Framework based on controlled Experiments</td>
+    <td>Final Draft Written Report of Milestone #2 (each team member working on above goals) 
 </td>
-    <td>More sophisticated development reports, new solutions to old problems in code</td>
+    <td>Jasmine, Brendon, Howard, Samprith</td>
     <td></td>
   </tr>
   <tr>
     <td>Week 9 Thurs.
 </td>
-    <td>Analytical, summative, in-depth and personal reflections of what we achieved in data collection process and the pros/cons of our approach.</td>
-    <td>Summative, general report and analysis of what we achieved so far with our research, data collection and coding.</td>
-    <td></td>
+    <td>Final Project Video</td>
+    <td>Start brainstorming video ideas, start filming</td>
+    <td>Jasmine, Brendon, Howard, Samprith</td>
   </tr>
   <tr>
     <td>Week 10 Tues.</td>
     <td>Finish Project </td>
-    <td></td>
-    <td></td>
+    <td>Edit film, produce final video</td>
+    <td>Jasmine, Brendon, Howard, Samprith</td>
   </tr>
   <tr>
     <td>Week 10 Thurs.
 </td>
     <td>Finish Project </td>
-    <td>Final Report Due</td>
+    <td>Final Report, Final Video Due</td>
     <td>Jasmine, Brendon, Howard, Samprith</td>
   </tr>
 </table>
