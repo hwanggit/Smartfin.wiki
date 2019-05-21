@@ -2,4 +2,4 @@
 
 ### Jasmine, Samprith, Howard, Brendon
 
-### 05/10/19
+### Spring Quarter 2019
