@@ -1,8 +1,8 @@
-#Samprith Kalakata
-#May, 2019 
+# Samprith Kalakata
+# May, 2019 
 
-#Attempting to calculate significant wave height from data generated from SmartFin (https://smartfin.org/)
-#Research consulted: https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1
+# Attempting to calculate significant wave height from data generated from SmartFin (https://smartfin.org/)
+# Research consulted: https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1
 ```
 
 
