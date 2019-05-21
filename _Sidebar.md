@@ -3,11 +3,11 @@
 + **Documentation**
    + **[Abstract](https://github.com/hwanggit/Smartfin/wiki/Abstract)**
    + **[Specification](https://github.com/hwanggit/Smartfin/wiki/Specification)**
-   + **[Milestone Submit](https://github.com/hwanggit/Smartfin/wiki/Milestone-1)**
+   + **[Milestone 1](https://github.com/hwanggit/Smartfin/wiki/Milestone-1)**
       + **[Brendon and Jasmine](https://github.com/hwanggit/Smartfin/wiki/Wave-Height)**
       + **[Samprith](https://github.com/hwanggit/Smartfin/wiki/Dead-Reckoning)**
       + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction)**
-   + **[Milestone Submit 2](https://github.com/hwanggit/Smartfin/wiki/Milestone-2)**
+   + **[Milestone 2](https://github.com/hwanggit/Smartfin/wiki/Milestone-2)**
       + **[Brendon and Jasmine](https://github.com/hwanggit/Smartfin/wiki/Wave-Height)**
       + **[Samprith](https://github.com/hwanggit/Smartfin/wiki/Dead-Reckoning)**
       + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction)**
