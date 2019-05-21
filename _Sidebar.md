@@ -7,6 +7,10 @@
       + **[Brendon and Jasmine](https://github.com/hwanggit/Smartfin/wiki/Wave-Height)**
       + **[Samprith](https://github.com/hwanggit/Smartfin/wiki/Dead-Reckoning)**
       + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction)**
+   + **[Milestone Submit](https://github.com/hwanggit/Smartfin/wiki/Milestone-2)**
+      + **[Brendon and Jasmine](https://github.com/hwanggit/Smartfin/wiki/Wave-Height)**
+      + **[Samprith](https://github.com/hwanggit/Smartfin/wiki/Dead-Reckoning)**
+      + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction)**
 + **[Schedule](https://github.com/hwanggit/Smartfin/wiki/Schedule)**
 + **[Solutions](https://github.com/hwanggit/Smartfin/wiki/Solutions-(So-Far))**
 + **[References](https://github.com/hwanggit/Smartfin/wiki/References)**
