@@ -1,6 +1,5 @@
 + “A Comparison of Methods for Determining Significant Wave Heights”
-[Link]
-(https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1)
+[Link](https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1)
 
 + “Datawell Waverider Reference Manual”
 [Link](http://m.cdip.ucsd.edu/documents/index/gauge_docs/mk3.pdf)
