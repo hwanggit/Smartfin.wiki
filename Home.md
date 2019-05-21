@@ -17,11 +17,11 @@
 
 Our goals for this quarter are the following:
 
-+ [Determine the initial orientation of the Smartfin when it is powered on.]
-+ [Calculate the wave height, period, frequency, and direction based on orientation.]
-+ [Improve the robustness and correctness of data collection through filtering.]
++ Determine the initial orientation of the Smartfin when it is powered on.
++ Calculate the wave height, period, frequency, and direction based on orientation.
++ Improve the robustness and correctness of data collection through filtering.
 
-[See Our Solutions Here!]
+[See Our Solutions Here!](https://github.com/hwanggit/Smartfin/wiki/Milestone-1)
 
 ***
 
