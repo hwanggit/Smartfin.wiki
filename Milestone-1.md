@@ -12,3 +12,7 @@ Jasmine's Milestone Goals:
 Howard's Milestone Goals:
 
 To **get a B**, I must first use Buoy-Calibrated Smartfin data to determine wave direction, so that we can derive a directional plot using polar coordinates, as well as a 3-D plot of Azimuth and Altitude (this is assuming the Smartfin is oriented on the buoy so that it is riding with the wave and not against it). **To get an A**, must obtain accuracy within a certain error threshold by comparing results against actual CDIP buoy data, furthermore, need to make method work for real surf data, and differentiate findings based on different surfer behaviour, such as riding against the wave, riding with the wave, changing direction, wiping out, etc.
+
+Brendon's Milestone Goals:
+
+To **get a B** in this class, I need to write up code to determine the initial orientation of the Smartfin and analyze the results of the code run on controlled data sets. **To get an A**, in addition to the above goal, I also need to analyze data from an actual surf session and do a write-up which compares how accurate the orientation code is on real-world data compared to controlled data, and document points of interest in the code where miscalculations may occur. I also need to create a simulation to visualize the differences between what we expect to occur, and what actually occurs.
