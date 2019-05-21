@@ -127,7 +127,7 @@ https://www.ndbc.noaa.gov/wavemeas.pdf
 
 how to determine Wave direction from given constraints and instruments?
 
-# Approach 1 (use the fin):
+### Approach 1 (use the fin):
 
 + Use embedded IMU to determine wave density changes when surfer orients his/her surfboard any which way. The direction in which the wave density is most prevalent is the incoming direction of the wave. This is because is the surfer’s board is against the wave, more force and mass will be pushing against the Fin. 
 + Calculate wave density from acceleration values of the surfboard or lack thereof. This can be done by taking into account the mass of the surfer and the energy it takes to move the surfer a certain distance, whether this is against the wave or with the wave
