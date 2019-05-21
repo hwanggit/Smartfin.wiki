@@ -131,11 +131,11 @@ Samprith - “Dead Reckoning” attempt #2, fix errors in unit conversion
     <td>Jasmine, Brendon, Howard, Samprith</td>
   </tr>
   <tr>
+    <td>Week 9  Tues.</td>
     <td>Milestone #2: Robust Data Processing Framework based on controlled Experiments</td>
     <td>Final Draft Written Report of Milestone #2 (each team member working on above goals) 
 </td>
     <td>Jasmine, Brendon, Howard, Samprith</td>
-    <td></td>
   </tr>
   <tr>
     <td>Week 9 Thurs.
