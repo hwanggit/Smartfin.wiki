@@ -49,28 +49,98 @@ This is included in the project schedule section of the wiki.
 
 # Project Development
 
-## Brendon
+## Filtering, Orientation - Brendon
 
-1. Writing code to orient the fin so as to determine the vertical axis of the fin in the water.
+### Problem: 
 
-2. Writing code for filtering data better to remove oceanic noise. Currently we need to determine what is the best bypass filter to use.
+How to determine the orientation of the device from the Smartfin’s IMU data. How to determine what filters to use on the data (high pass/low pass/buttersworth).
 
-## Jasmine 
+### Solution:
 
-1. Writing code for calculating wave frequency. We do this pretty well but still need to improve upon it. Sometimes, the peak frequency is not the actual frequency that we thought we would calculate (from our controlled tests). How do we find the “true” frequency in our generated signals? Do we need better filtering techniques for filtering out noise? 
+(Adapted from https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1)
++ Calculate orientation
++ Library scikit seems to have a way to find orientation based on IMU data...
++ Determine what filters to use
++ There are two limitations that will keep the buoy from accurately measuring the waves:
+   + At higher frequencies, the wave wavelength becomes comparable to the buoy dimensions and the buoy will not be able to 
+     follow the particular waves anymore (geometric attenuation). In other words, there is lots of noise.
++ Solution: Apply a low pass filter
++ At lower frequencies, the accelerations become very small and disappear in the sensor noise.
++ Solution: Apply a high pass filter
 
-## Samprith 
+### Sources: 
 
-1. Writing code for calculating wave height.
-2. Using spectral analysis method and double integration method.
-3. A problem that we have had in the past is not having the correct units on the y-axis; we need to figure out how to calculate this correctly using each of the above methodologies.
++ “A Comparison of Methods for Determining Significant Wave Heights”
+https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1
 
-## Howard
++ “Datawell Waverider Reference Manual”
+http://m.cdip.ucsd.edu/documents/index/gauge_docs/mk3.pdf
 
-1. Writing code for calculating wave direction.
-2. Use spectral analysis/the wave energy density to determine direction of wave.
-3. Render models of IMU behaviour and motion to more accurately predict direction.
-4. Use magnetometer in conjunction with wave density.
++ “How can I calculate displacement from accelerometer data?”
+https://www.researchgate.net/post/How_can_I_calculate_displacement_from_accelerometer_data
+
++ “Using Inertial Sensors for Position and Orientation Estimation:
+https://arxiv.org/pdf/1704.06053.pdf
+
+## Wave Period and Frequency - Jasmine
+
+### Problem: 
+
+How to determine wave period and frequency from the Smartfin’s IMU data? 
+
+### Solution: 
+
+(Adapted from https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1)
++ Obtain vertical acceleration 
++ Assumption: using controlled experiment data, we already know that the fin is essentially upright, so we can just use IMU A2 since we believe the error between reported vertical acceleration and actual vertical acceleration to be small
++ When Brendon’s orientation code is written, we can test using the “real” vertical acceleration 
++ Filter to remove outliers in acceleration data, then linearly detrend data
++ remove values > 3x the standard deviation
++ data interpolation using cubic splines to replace removed outliers
++ Kalman filter
++ Take FFT of filtered vertical acceleration data, then use Kaiser-Bessel window to reduce spectral leakage, then calculate power spectra for acceleration wave spectra
++ Apply frequency-domain filter to remove low-frequency noise
++ Noise-corrected acceleration spectra is converted into displacement spectra by dividing by the frequency to the fourth power
++ Apply heave RAO used by NDBC and determine significant wave height, peak period, and mean wave were determined from the displacement spectra (using definitions provided on the NDBC website: http:// www.ndbc.noaa.gov/)
++ Choose reported peak frequency as “true” frequency
++ Test on controlled pool experiments to verify correctness; later test against CDIP results to verify correctness on ocean data
+
+### Sources: 
+
++ “A Comparison of Methods for Determining Significant Wave Heights” 
+https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1
+
++ “Datawell Waverider Reference Manual” 
+http://m.cdip.ucsd.edu/documents/index/gauge_docs/mk3.pdf
+
++ “Nondirectional and directional wave data analysis procedures” 
+https://www.ndbc.noaa.gov/wavemeas.pdf
+
+# Wave Height - Samprith 
+
+### Sources: 
++ “A Comparison of Methods for Determining Significant Wave Heights” https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1
+
+# Wave Direction - Howard
+
+## Problem: 
+
+how to determine Wave direction from given constraints and instruments?
+
+# Approach 1 (use the fin):
+
++ Use embedded IMU to determine wave density changes when surfer orients his/her surfboard any which way. The direction in which the wave density is most prevalent is the incoming direction of the wave. This is because is the surfer’s board is against the wave, more force and mass will be pushing against the Fin. 
++ Calculate wave density from acceleration values of the surfboard or lack thereof. This can be done by taking into account the mass of the surfer and the energy it takes to move the surfer a certain distance, whether this is against the wave or with the wave
++ Use these density values in a 360 degree context to pinpoint the direction the wave is coming from AKA hitting the board most strongly.
++ Take tests at proximal locations to determine if results are collectively accurate, or simply an errored reading.
+
+### Approach 2 (use existing buoys):
+
++ The second approach is to use the scattered buoys to get a general sense of which direction the wave is traveling within a certain area of the ocean 
++ This approach is technically more accurate as there is less room for minor errors such as error readings with the smartfin and erratic movements involving the surfer.
+
++ Source/inspiration:  
+https://cdip.ucsd.edu/?nav=recent&sub=observed&stn=073&stream=p1&xitem=splot
 
 
 ## Hardware/Software
