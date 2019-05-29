@@ -12,7 +12,7 @@
 
 ### Howard's Milestone Goals:
 
-To **get a B**, I must first use Buoy-Calibrated Smartfin data to determine wave direction, so that we can derive a directional plot using polar coordinates, as well as a 3-D plot of Azimuth and Altitude (this is assuming the Smartfin is oriented on the buoy so that it is riding with the wave and not against it). **To get an A**, must compare results against actual CDIP buoy data, furthermore, need to make method work for real surf data, and differentiate findings based on different surfer behaviour, such as riding against the wave, riding with the wave, changing direction, wiping out, etc.
+To **get a B**, I must first use Buoy-Calibrated Smartfin data to determine wave direction, so that we can derive a directional plot using polar coordinates, as well as a 3-D plot of Azimuth and Altitude (this is assuming the Smartfin is oriented on the buoy so that it is riding with the wave and not against it). **To get an A**, must compare results against actual CDIP buoy data and get less than 10% error, furthermore, need to make method work for real surf data, and differentiate findings based on different surfer behaviour, such as riding against the wave, riding with the wave, changing direction, wiping out, etc.
 
 ### Brendon's Milestone Goals:
 
