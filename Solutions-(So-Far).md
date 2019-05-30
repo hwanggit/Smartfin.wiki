@@ -11044,138 +11044,1143 @@ print(saved_copy_motion_df)
             2019-05-21 21:12:29.526000+00:00     NaN     NaN     NaN     NaN   
             2019-05-21 21:12:29.559000+00:00     NaN     NaN     NaN     NaN   
             2019-05-21 21:12:29.592000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.625000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.658000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.691000+00:00    12.0    11.0    18.0  -535.0   
-            2019-05-21 21:12:29.724000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.757000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.790000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.823000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.856000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.889000+00:00    12.0    10.0    18.0  -543.0   
-            2019-05-21 21:12:29.922000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.955000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:29.988000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:30.021000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:30.054000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:30.087000+00:00    13.0    11.0    17.0  -535.0   
-            2019-05-21 21:12:30.120000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:30.153000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:12:30.186000+00:00     NaN     NaN     NaN     NaN   
-    ...                                          ...     ...     ...     ...   
-            2019-05-21 21:31:34.494000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.527000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.560000+00:00    72.0    95.0   -97.0  -291.0   
-            2019-05-21 21:31:34.593000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.626000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.659000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.692000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.725000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.758000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.791000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.824000+00:00    19.0   -38.0    26.0  -286.0   
-            2019-05-21 21:31:34.857000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.890000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.923000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.956000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:34.989000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.022000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.055000+00:00    74.0    80.0    22.0  -295.0   
-            2019-05-21 21:31:35.088000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.121000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.154000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.187000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.220000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.253000+00:00    -7.0    18.0    47.0  -285.0   
-            2019-05-21 21:31:35.286000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.319000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.352000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.385000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.418000+00:00     NaN     NaN     NaN     NaN   
-            2019-05-21 21:31:35.451000+00:00     2.0    66.0    21.0  -318.0   
-    
-                                              IMU M2  IMU M3  Latitude  Longitude  
-    ride_id UTC                                                                    
-    16090   2019-05-21 21:12:29.229000+00:00   162.0   -76.0       NaN        NaN  
-            2019-05-21 21:12:29.262000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.295000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.328000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.361000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.394000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.427000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.460000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.493000+00:00   648.0  -302.0       NaN        NaN  
-            2019-05-21 21:12:29.526000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.559000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.592000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.625000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.658000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.691000+00:00   649.0  -303.0       NaN        NaN  
-            2019-05-21 21:12:29.724000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.757000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.790000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.823000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.856000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.889000+00:00   655.0  -311.0       NaN        NaN  
-            2019-05-21 21:12:29.922000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.955000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:29.988000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:30.021000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:30.054000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:30.087000+00:00   655.0  -303.0       NaN        NaN  
-            2019-05-21 21:12:30.120000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:30.153000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:12:30.186000+00:00     NaN     NaN       NaN        NaN  
-    ...                                          ...     ...       ...        ...  
-            2019-05-21 21:31:34.494000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.527000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.560000+00:00   323.0     7.0       NaN        NaN  
-            2019-05-21 21:31:34.593000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.626000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.659000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.692000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.725000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.758000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.791000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.824000+00:00   316.0     6.0       NaN        NaN  
-            2019-05-21 21:31:34.857000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.890000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.923000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.956000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:34.989000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.022000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.055000+00:00   329.0     9.0       NaN        NaN  
-            2019-05-21 21:31:35.088000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.121000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.154000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.187000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.220000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.253000+00:00   309.0    19.0       NaN        NaN  
-            2019-05-21 21:31:35.286000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.319000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.352000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.385000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.418000+00:00     NaN     NaN       NaN        NaN  
-            2019-05-21 21:31:35.451000+00:00   326.0   -12.0       NaN        NaN  
-    
-    [34735 rows x 12 columns]
+            2019-05-21 21:12:29.625000+00:00     NaN     NaN     NaN     NaN 
 
+
+# Import all necessary python packages
 
 
 ```python
-#Reading data from ride_ids = ['xxxxx']
-#The name of the motion dataframe is: motion_df
+# Howard Wang 05/14/19
+# CSE 145: Embedded systems and design
 
-#Get times from the "Time" column to create time_o_list and time_e_list.
-#Get imus from the "IMU A[*]" column to create the imu acc arrays. 
+# Main Database: https://surf.smartfin.org/
+
+# Analyzing data from Buoy Calibration experiment to get wave direction.
+# First, parse the data from the .CSV file containing ocean and wave motion data.
+# This data comes from a controlled experiment (CE3), so we are assuming that 
+# all of the vertical accelerations are contained in IMUA2.
+
+# MATPLOTLIB
+import matplotlib
+import matplotlib.pyplot as plt
+import matplotlib.dates as mdates
+from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.animation as animation
+
+#from mpl_toolkits.basemap import Basemap
+
+# DATAFRAMES
+import pandas as pd
+import numpy as np
+
+# SCIPY
+from scipy import stats
+from scipy import constants
+from scipy import signal #added
+from scipy.interpolate import CubicSpline
+from scipy.interpolate import interp1d
+from scipy.integrate import simps
+from scipy.integrate import cumtrapz
+import pylab as pylab
+
+# SYSTEM and CONVERSION TOOLS
+import math
+import abc
+import sys
+import csv
+import io
+import os
+import datetime
+import pytz
+import re
+
+# MODELING AND GRAPHS
+import peakutils
+import statsmodels.api as sm
+
+# URL REQUESTS
+import requests
+
+# VECTORS AND GRAPHICS
+import mpld3
+import folium
+# import cmocean
+import skinematics as skin
+from skinematics import quat, vector, misc, rotmat, imus, view
+import pygame
+
+# PLOTTING TOOLS
+from plotly import tools 
+import plotly.offline
+import plotly.graph_objs as go
+
+%matplotlib notebook
+%matplotlib inline
+
+print("Done!")
+```
+
+    Done!
+
+
+# Use recent buoy-float ride (*16083*)
+
+
+```python
+ride_ids = ['16083'] 
+# This is the recent (May 15th buoy float session ID)
+# A smartfin was placed next to a real buoy and data was collected
+# Now data must be scrutinized against buoy float data
+print("Done!")
+```
+
+    Done!
+
+
+# Scrape motion and ocean csv data from smartfin database
+
+
+```python
+#%% Fin ID scraper
+# Input fin ID, get all ride IDs
+# base URL to which we'll append given fin IDs
+fin_url_base = 'http://surf.smartfin.org/fin/'
+
+# Look for the following text in the HTML contents in fcn below
+str_id_ride = 'rideId = \'' # backslash allows us to look for single quote
+str_id_date = 'var date = \'' # backslash allows us to look for single quote
+
+#%% Ride ID scraper
+# Input ride ID, get ocean and motion CSVs
+# Base URL to which we'll append given ride IDs
+ride_url_base = 'https://surf.smartfin.org/ride/'
+
+# Look for the following text in the HTML contents in fcn below
+str_id_csv = 'img id="temperatureChart" class="chart" src="' 
+
+def get_csv_from_ride_id(rid):
+    # Build URL for each individual ride
+    ride_url = ride_url_base+str(rid)
+    print(ride_url)
+    
+    # Get contents of ride_url
+    html_contents = requests.get(ride_url).text
+    
+    # Find CSV identifier 
+    loc_csv_id = html_contents.find(str_id_csv)
+    
+    # Different based on whether user logged in with FB or Google
+    offset_googleOAuth = [46, 114]
+    offset_facebkOAuth = [46, 112]
+    if html_contents[loc_csv_id+59] == 'f': # Facebook login
+        off0 = offset_facebkOAuth[0]
+        off1 = offset_facebkOAuth[1]
+    else: # Google login
+        off0 = offset_googleOAuth[0]
+        off1 = offset_googleOAuth[1]
+        
+    csv_id_longstr = html_contents[loc_csv_id+off0:loc_csv_id+off1]
+    
+    # Stitch together full URL for CSV
+    if ("media" in csv_id_longstr) & ("Calibration" not in html_contents): # other junk URLs can exist and break everything
+        
+        ocean_csv_url = 'https://surf.smartfin.org/'+csv_id_longstr+'Ocean.CSV'
+        motion_csv_url = 'https://surf.smartfin.org/'+csv_id_longstr+'Motion.CSV'
+        
+        print(ocean_csv_url)
+        # Go to ocean_csv_url and grab contents (theoretically, a CSV)
+        oceanCSV = requests.get(ocean_csv_url).content
+        ocean_df_small = pd.read_csv(io.StringIO(oceanCSV.decode('utf-8')))
+
+        # Grab CSV from motion url
+        motionCSV = requests.get(motion_csv_url).content
+        motion_df_small = pd.read_csv(io.StringIO(motionCSV.decode('utf-8')))
+        
+        return ocean_df_small, motion_df_small
+
+    else:
+        ocean_df_small_resample = pd.DataFrame() # empty DF just so something is returned
+        motion_df_small_resample = pd.DataFrame() 
+        return ocean_df_small_resample, motion_df_small_resample
+
+print("Done!")
+```
+
+    Done!
+
+
+# Print out both dataframes
+
+
+```python
+appended_ocean_list = [] # list of DataFrames from original CSVs
+appended_motion_list = []
+appended_multiIndex = [] # fin_id & ride_id used to identify each DataFrame
+
+## Nested loops (for each fin ID, find all ride IDs, then build a DataFrame from all ride CSVs)
+## (Here, ride IDS are either ocean or motion dataframes)
+count_good_fins = 0
+    
+# Loop over ride_ids and find CSVs
+for rid in ride_ids:
+    try:
+        new_ocean_df, new_motion_df = get_csv_from_ride_id(rid) # get given ride's CSV from its ride ID using function above
+        #print(len(new_ocean_df))
+        #print(len(new_motion_df))
+        if not new_ocean_df.empty: # Calibration rides, for example
+            # Append only if DF isn't empty. There may be a better way to control empty DFs which are created above
+            appended_multiIndex.append(str(rid)) # build list to be multiIndex of future DataFrame
+            appended_ocean_list.append(new_ocean_df)
+            appended_motion_list.append(new_motion_df)
+            print("Ride data has been uploaded.")
+            #print("Ride: ", rid, "data has been uploaded.")
+            count_good_fins += 1
+        
+    except: 
+        print("Ride threw an exception!")
+        #print("Ride ", rid, "threw an exception!")    
+
+#%% Build the "Master" DataFrame
+
+# appended_ocean_df.summary()
+df_keys = tuple(appended_multiIndex) # keys gotta be a tuple, a list which data in it cannot be changed
+ocean_df = pd.concat(appended_ocean_list, keys = df_keys, names=['ride_id'])
+motion_df = pd.concat(appended_motion_list, keys = df_keys, names = ['ride_id'])
+
+# Print motion and Ocean dataframes
+print(motion_df)
+print(ocean_df)
+```
+
+    https://surf.smartfin.org/ride/16083
+    https://surf.smartfin.org/media/201905/google_105349665704999793400_0006667E229D_190515161151_Ocean.CSV
+    Ride data has been uploaded.
+                                             UTC       Time  IMU A1  IMU A2  \
+    ride_id                                                                   
+    16083   0     2019-05-15T16:11:51.2410+00:00  762168371   -59.0   505.0   
+            1     2019-05-15T16:11:51.4940+00:00  762168623   -56.0   493.0   
+            2     2019-05-15T16:11:51.7460+00:00  762168873   -60.0   524.0   
+            3     2019-05-15T16:11:51.9990+00:00  762169125   -58.0   551.0   
+            4     2019-05-15T16:11:52.2510+00:00  762169375   -57.0   519.0   
+            5     2019-05-15T16:11:52.5030+00:00  762169625   -56.0   450.0   
+            6     2019-05-15T16:11:52.7540+00:00  762169875   -57.0   439.0   
+            7     2019-05-15T16:11:53.0070+00:00  762170126   -56.0   497.0   
+            8     2019-05-15T16:11:53.2580+00:00  762170376   -59.0   506.0   
+            9     2019-05-15T16:11:53.5110+00:00  762170627   -57.0   501.0   
+            10    2019-05-15T16:11:53.7630+00:00  762170877   -59.0   499.0   
+            11    2019-05-15T16:11:54.0140+00:00  762171127   -60.0   502.0   
+            12    2019-05-15T16:11:54.2680+00:00  762171379   -59.0   446.0   
+            13    2019-05-15T16:11:54.5190+00:00  762171629   -56.0   478.0   
+            14    2019-05-15T16:11:54.7710+00:00  762171879   -59.0   535.0   
+            15    2019-05-15T16:11:55.0240+00:00  762172130   -59.0   553.0   
+            16    2019-05-15T16:11:55.2670+00:00  762172372   -60.0   520.0   
+            17    2019-05-15T16:11:55.5200+00:00  762172623   -61.0   567.0   
+            18    2019-05-15T16:11:55.7710+00:00  762172873   -63.0   589.0   
+            19    2019-05-15T16:11:56.0250+00:00  762173125   -64.0   601.0   
+            20    2019-05-15T16:11:56.2770+00:00  762173375   -62.0   510.0   
+            21    2019-05-15T16:11:56.5290+00:00  762173626   -59.0   470.0   
+            22    2019-05-15T16:11:56.7810+00:00  762173876   -60.0   537.0   
+            23    2019-05-15T16:11:57.0330+00:00  762174127   -56.0   457.0   
+            24    2019-05-15T16:11:57.2850+00:00  762174377   -56.0   421.0   
+            25    2019-05-15T16:11:57.5370+00:00  762174627   -58.0   456.0   
+            26    2019-05-15T16:11:57.7880+00:00  762174877   -63.0   527.0   
+            27    2019-05-15T16:11:58.0410+00:00  762175128   -59.0   492.0   
+            28    2019-05-15T16:11:58.2940+00:00  762175379   -57.0   480.0   
+            29    2019-05-15T16:11:58.5460+00:00  762175630   -56.0   440.0   
+    ...                                      ...        ...     ...     ...   
+            6440  2019-05-15T16:35:41.0010+00:00  763589006   465.0    42.0   
+            6441  2019-05-15T16:35:41.2040+00:00  763589207   495.0    48.0   
+            6442  2019-05-15T16:35:41.4050+00:00  763589407   482.0    72.0   
+            6443  2019-05-15T16:35:41.6070+00:00  763589608   511.0    47.0   
+            6444  2019-05-15T16:35:41.8090+00:00  763589808   540.0    22.0   
+            6445  2019-05-15T16:35:42.0110+00:00  763590009   546.0   -31.0   
+            6446  2019-05-15T16:35:42.2120+00:00  763590209   547.0   -69.0   
+            6447  2019-05-15T16:35:42.4130+00:00  763590409   486.0   -21.0   
+            6448  2019-05-15T16:35:42.6160+00:00  763590610   453.0   -31.0   
+            6449  2019-05-15T16:35:42.8160+00:00  763590809   445.0   -22.0   
+            6450  2019-05-15T16:35:43.0170+00:00  763591009   431.0   -12.0   
+            6451  2019-05-15T16:35:43.2190+00:00  763591209   440.0   -29.0   
+            6452  2019-05-15T16:35:43.4200+00:00  763591409   477.0     5.0   
+            6453  2019-05-15T16:35:43.6220+00:00  763591610   465.0   -35.0   
+            6454  2019-05-15T16:35:43.8240+00:00  763591811   465.0   -38.0   
+            6455  2019-05-15T16:35:44.0260+00:00  763592011   474.0   -77.0   
+            6456  2019-05-15T16:35:44.2270+00:00  763592211   475.0   -15.0   
+            6457  2019-05-15T16:35:44.4290+00:00  763592412   509.0   -13.0   
+            6458  2019-05-15T16:35:44.6310+00:00  763592612   520.0    -3.0   
+            6459  2019-05-15T16:35:44.8320+00:00  763592812   500.0  -308.0   
+            6460  2019-05-15T16:35:45.0000+00:00  763592979     NaN     NaN   
+            6461  2019-05-15T16:35:45.0340+00:00  763593013   533.0    -5.0   
+            6462  2019-05-15T16:35:45.2370+00:00  763593214   544.0   -18.0   
+            6463  2019-05-15T16:35:45.4290+00:00  763593405   529.0   -21.0   
+            6464  2019-05-15T16:35:45.6300+00:00  763593605   542.0   -20.0   
+            6465  2019-05-15T16:35:45.8310+00:00  763593805   549.0   -93.0   
+            6466  2019-05-15T16:35:46.0330+00:00  763594005   521.0   -29.0   
+            6467  2019-05-15T16:35:46.2350+00:00  763594206   522.0   -22.0   
+            6468  2019-05-15T16:35:46.4370+00:00  763594407   499.0   -17.0   
+            6469  2019-05-15T16:35:46.6390+00:00  763594608   421.0   371.0   
+    
+                  IMU A3  IMU G1  IMU G2  IMU G3  IMU M1  IMU M2  IMU M3  \
+    ride_id                                                                
+    16083   0       63.0     3.0    15.0    56.0    29.0  -145.0   197.0   
+            1       62.0   -68.0   -14.0    65.0    12.0  -148.0   194.0   
+            2       87.0   -27.0   -12.0    23.0    16.0  -150.0   188.0   
+            3       97.0    66.0    22.0   -84.0    15.0  -161.0   177.0   
+            4       91.0     6.0    30.0  -103.0    29.0  -139.0   187.0   
+            5       82.0   -36.0    34.0   -31.0    37.0  -141.0   185.0   
+            6       78.0    28.0    36.0    74.0    36.0  -148.0   192.0   
+            7       63.0    27.0    25.0   107.0    28.0  -138.0   200.0   
+            8       76.0  -103.0     3.0     0.0    23.0  -155.0   195.0   
+            9       89.0    -1.0    26.0   -36.0    26.0  -154.0   184.0   
+            10      88.0    77.0    48.0   -38.0    28.0  -144.0   184.0   
+            11      77.0    -4.0    36.0   -31.0    26.0  -142.0   194.0   
+            12      63.0   -59.0    11.0    32.0    37.0  -145.0   187.0   
+            13      75.0   -42.0    -5.0   104.0    23.0  -155.0   181.0   
+            14      87.0    29.0     2.0    90.0    18.0  -158.0   178.0   
+            15      99.0    14.0    22.0   -77.0    18.0  -156.0   180.0   
+            16      87.0     3.0    22.0   -32.0    17.0  -153.0   191.0   
+            17      93.0     2.0    28.0   -30.0    29.0  -151.0   179.0   
+            18      97.0     9.0    30.0    16.0    26.0  -150.0   186.0   
+            19      81.0    52.0    35.0    13.0    26.0  -148.0   188.0   
+            20      71.0    -3.0    12.0    22.0    26.0  -146.0   190.0   
+            21      81.0    -6.0     0.0    46.0    19.0  -145.0   195.0   
+            22      91.0    36.0    18.0    28.0    26.0  -152.0   190.0   
+            23      70.0   -18.0    22.0   -22.0    18.0  -144.0   200.0   
+            24      67.0   -55.0    13.0   -25.0    24.0  -150.0   194.0   
+            25      72.0    -8.0     3.0    27.0    25.0  -145.0   187.0   
+            26      90.0   -12.0     6.0    24.0    23.0  -147.0   175.0   
+            27      81.0   -19.0    19.0   -23.0    23.0  -147.0   181.0   
+            28      77.0   -33.0    22.0   -63.0    33.0  -153.0   181.0   
+            29      73.0   -24.0    21.0   -57.0    33.0  -141.0   177.0   
+    ...              ...     ...     ...     ...     ...     ...     ...   
+            6440   230.0    38.0    24.0   -28.0  -219.0    43.0  -133.0   
+            6441   213.0    -3.0    18.0     0.0  -221.0    39.0  -123.0   
+            6442   209.0   -12.0    10.0    75.0  -220.0    44.0  -120.0   
+            6443   194.0   -56.0   -12.0   151.0  -225.0    49.0  -123.0   
+            6444   167.0   -55.0   -26.0   163.0  -230.0    70.0  -126.0   
+            6445   147.0   -34.0   -23.0    88.0  -234.0    80.0  -124.0   
+            6446   137.0    49.0    25.0     3.0  -238.0    94.0  -112.0   
+            6447   127.0  -106.0    -8.0   -62.0  -241.0    89.0  -123.0   
+            6448   118.0  -117.0    -4.0   -61.0  -250.0    88.0  -118.0   
+            6449   127.0    30.0   -15.0   -10.0  -245.0    93.0  -111.0   
+            6450   127.0   -78.0   -20.0     7.0  -246.0    92.0  -110.0   
+            6451   125.0    21.0   -27.0    65.0  -255.0    91.0  -105.0   
+            6452   139.0   -59.0     3.0    49.0  -256.0   100.0   -96.0   
+            6453   142.0  -157.0     5.0    -2.0  -250.0   112.0  -100.0   
+            6454   123.0  -291.0    26.0   -31.0  -250.0   130.0  -100.0   
+            6455   130.0   -31.0    10.0   -61.0  -255.0   131.0  -103.0   
+            6456   142.0    11.0    23.0   -57.0  -255.0   125.0  -105.0   
+            6457   136.0    25.0    17.0   -16.0  -259.0   125.0   -97.0   
+            6458   137.0   -32.0     0.0    24.0  -249.0   113.0   -93.0   
+            6459   156.0    39.0     4.0    26.0  -259.0   121.0   -89.0   
+            6460     NaN     NaN     NaN     NaN     NaN     NaN     NaN   
+            6461   122.0   -19.0    -8.0    57.0  -262.0   120.0   -92.0   
+            6462   101.0   -26.0     4.0    36.0  -261.0   129.0   -93.0   
+            6463   124.0     2.0    21.0    -3.0  -261.0   129.0   -93.0   
+            6464   107.0    -3.0    26.0   -24.0  -267.0   125.0   -99.0   
+            6465    82.0   -29.0    30.0   -44.0  -257.0   119.0   -93.0   
+            6466    97.0    21.0    29.0   -38.0  -269.0   119.0   -99.0   
+            6467   108.0     0.0    12.0   -22.0  -266.0   120.0  -100.0   
+            6468    97.0   -17.0     0.0     5.0  -255.0   121.0   -93.0   
+            6469    45.0    88.0     4.0    46.0  -272.0   112.0   -90.0   
+    
+                   Latitude   Longitude  
+    ride_id                              
+    16083   0           NaN         NaN  
+            1           NaN         NaN  
+            2           NaN         NaN  
+            3           NaN         NaN  
+            4           NaN         NaN  
+            5           NaN         NaN  
+            6           NaN         NaN  
+            7           NaN         NaN  
+            8           NaN         NaN  
+            9           NaN         NaN  
+            10          NaN         NaN  
+            11          NaN         NaN  
+            12          NaN         NaN  
+            13          NaN         NaN  
+            14          NaN         NaN  
+            15          NaN         NaN  
+            16          NaN         NaN  
+            17          NaN         NaN  
+            18          NaN         NaN  
+            19          NaN         NaN  
+            20          NaN         NaN  
+            21          NaN         NaN  
+            22          NaN         NaN  
+            23          NaN         NaN  
+            24          NaN         NaN  
+            25          NaN         NaN  
+            26          NaN         NaN  
+            27          NaN         NaN  
+            28          NaN         NaN  
+            29          NaN         NaN  
+    ...                 ...         ...  
+            6440        NaN         NaN  
+            6441        NaN         NaN  
+            6442        NaN         NaN  
+            6443        NaN         NaN  
+            6444        NaN         NaN  
+            6445        NaN         NaN  
+            6446        NaN         NaN  
+            6447        NaN         NaN  
+            6448        NaN         NaN  
+            6449        NaN         NaN  
+            6450        NaN         NaN  
+            6451        NaN         NaN  
+            6452        NaN         NaN  
+            6453        NaN         NaN  
+            6454        NaN         NaN  
+            6455        NaN         NaN  
+            6456        NaN         NaN  
+            6457        NaN         NaN  
+            6458        NaN         NaN  
+            6459        NaN         NaN  
+            6460  3286983.0 -11726667.0  
+            6461        NaN         NaN  
+            6462        NaN         NaN  
+            6463        NaN         NaN  
+            6464        NaN         NaN  
+            6465        NaN         NaN  
+            6466        NaN         NaN  
+            6467        NaN         NaN  
+            6468        NaN         NaN  
+            6469        NaN         NaN  
+    
+    [6470 rows x 13 columns]
+                                            UTC       Time  Temperature 1  \
+    ride_id                                                                 
+    16083   0    2019-05-15T16:11:50.7700+00:00  762167903            303   
+            1    2019-05-15T16:11:56.8280+00:00  762173923            303   
+            2    2019-05-15T16:12:02.8860+00:00  762179942            303   
+            3    2019-05-15T16:12:08.9450+00:00  762185962            303   
+            4    2019-05-15T16:12:15.0030+00:00  762191982            303   
+            5    2019-05-15T16:12:21.0620+00:00  762198002            303   
+            6    2019-05-15T16:12:27.1200+00:00  762204021            303   
+            7    2019-05-15T16:12:33.1780+00:00  762210041            303   
+            8    2019-05-15T16:12:39.2360+00:00  762216060            303   
+            9    2019-05-15T16:12:45.2950+00:00  762222080            303   
+            10   2019-05-15T16:12:51.3540+00:00  762228101            303   
+            11   2019-05-15T16:12:57.4130+00:00  762234121            303   
+            12   2019-05-15T16:13:03.4720+00:00  762240141            303   
+            13   2019-05-15T16:13:09.5310+00:00  762246162            303   
+            14   2019-05-15T16:13:15.5910+00:00  762252183            303   
+            15   2019-05-15T16:13:21.6500+00:00  762258203            303   
+            16   2019-05-15T16:13:27.7080+00:00  762264223            303   
+            17   2019-05-15T16:13:33.7660+00:00  762270242            303   
+            18   2019-05-15T16:13:39.8260+00:00  762276263            303   
+            19   2019-05-15T16:13:45.8830+00:00  762282282            303   
+            20   2019-05-15T16:13:51.9420+00:00  762288302            303   
+            21   2019-05-15T16:13:58.0010+00:00  762294322            302   
+            22   2019-05-15T16:14:04.0590+00:00  762300342            302   
+            23   2019-05-15T16:14:10.1170+00:00  762306361            303   
+            24   2019-05-15T16:14:16.1770+00:00  762312382            303   
+            25   2019-05-15T16:14:22.2350+00:00  762318402            303   
+            26   2019-05-15T16:14:28.2940+00:00  762324422            303   
+            27   2019-05-15T16:14:34.3530+00:00  762330442            302   
+            28   2019-05-15T16:14:40.4100+00:00  762336461            303   
+            29   2019-05-15T16:14:46.4680+00:00  762342480            303   
+    ...                                     ...        ...            ...   
+            208  2019-05-15T16:32:50.9970+00:00  763420087            303   
+            209  2019-05-15T16:32:57.0570+00:00  763426108            303   
+            210  2019-05-15T16:33:03.1170+00:00  763432129            304   
+            211  2019-05-15T16:33:09.1750+00:00  763438149            304   
+            212  2019-05-15T16:33:15.2340+00:00  763444169            305   
+            213  2019-05-15T16:33:21.2920+00:00  763450188            306   
+            214  2019-05-15T16:33:27.3500+00:00  763456208            306   
+            215  2019-05-15T16:33:33.4080+00:00  763462227            306   
+            216  2019-05-15T16:33:39.4680+00:00  763468248            307   
+            217  2019-05-15T16:33:45.5270+00:00  763474269            307   
+            218  2019-05-15T16:33:51.5860+00:00  763480289            308   
+            219  2019-05-15T16:33:57.6440+00:00  763486308            308   
+            220  2019-05-15T16:34:03.7020+00:00  763492328            309   
+            221  2019-05-15T16:34:09.7610+00:00  763498348            309   
+            222  2019-05-15T16:34:15.8210+00:00  763504369            309   
+            223  2019-05-15T16:34:21.8790+00:00  763510389            310   
+            224  2019-05-15T16:34:27.9380+00:00  763516409            310   
+            225  2019-05-15T16:34:33.9990+00:00  763522431            310   
+            226  2019-05-15T16:34:40.0570+00:00  763528451            311   
+            227  2019-05-15T16:34:46.1160+00:00  763534471            311   
+            228  2019-05-15T16:34:52.1740+00:00  763540490            311   
+            229  2019-05-15T16:34:58.2320+00:00  763546510            311   
+            230  2019-05-15T16:35:04.2910+00:00  763552530            312   
+            231  2019-05-15T16:35:10.3510+00:00  763558551            312   
+            232  2019-05-15T16:35:16.4100+00:00  763564571            312   
+            233  2019-05-15T16:35:22.4680+00:00  763570591            312   
+            234  2019-05-15T16:35:28.5270+00:00  763576611            312   
+            235  2019-05-15T16:35:34.5870+00:00  763582632            312   
+            236  2019-05-15T16:35:40.6450+00:00  763588652            312   
+            237  2019-05-15T16:35:46.7050+00:00  763594673            313   
+    
+                 Calibrated Temperature 1  Temperature 1 Stable  Temperature 2  \
+    ride_id                                                                      
+    16083   0                      18.938                 False           4734   
+            1                      18.938                 False           4744   
+            2                      18.938                 False           4743   
+            3                      18.938                 False           4745   
+            4                      18.938                 False           4745   
+            5                      18.938                  True           4751   
+            6                      18.938                  True           4747   
+            7                      18.938                  True           4748   
+            8                      18.938                  True           4741   
+            9                      18.938                  True           4746   
+            10                     18.938                  True           4748   
+            11                     18.938                  True           4749   
+            12                     18.938                  True           4743   
+            13                     18.938                  True           4747   
+            14                     18.938                  True           4750   
+            15                     18.938                  True           4747   
+            16                     18.938                  True           4756   
+            17                     18.938                  True           4744   
+            18                     18.938                  True           4744   
+            19                     18.938                  True           4743   
+            20                     18.938                  True           4745   
+            21                     18.875                  True           4739   
+            22                     18.875                  True           4743   
+            23                     18.938                  True           4740   
+            24                     18.938                 False           4744   
+            25                     18.938                 False           4741   
+            26                     18.938                  True           4746   
+            27                     18.875                  True           4746   
+            28                     18.938                  True           4748   
+            29                     18.938                  True           4748   
+    ...                               ...                   ...            ...   
+            208                    18.938                 False           4703   
+            209                    18.938                 False           4711   
+            210                    19.000                 False           4714   
+            211                    19.000                 False           4719   
+            212                    19.062                  True           4717   
+            213                    19.125                  True           4725   
+            214                    19.125                  True           4731   
+            215                    19.125                  True           4732   
+            216                    19.188                  True           4731   
+            217                    19.188                 False           4730   
+            218                    19.250                 False           4736   
+            219                    19.250                 False           4734   
+            220                    19.312                 False           4742   
+            221                    19.312                 False           4746   
+            222                    19.312                 False           4746   
+            223                    19.375                 False           4755   
+            224                    19.375                 False           4753   
+            225                    19.375                 False           4756   
+            226                    19.438                 False           4773   
+            227                    19.438                 False           4765   
+            228                    19.438                 False           4788   
+            229                    19.438                 False           4783   
+            230                    19.500                 False           4780   
+            231                    19.500                 False           4776   
+            232                    19.500                 False           4771   
+            233                    19.500                 False           4770   
+            234                    19.500                 False           4766   
+            235                    19.500                 False           4761   
+            236                    19.500                 False           4763   
+            237                    19.562                 False           4771   
+    
+                 Calibrated Temperature 2  Temperature 2 Stable  salinity  \
+    ride_id                                                                 
+    16083   0                      18.657                 False       NaN   
+            1                      18.696                 False       NaN   
+            2                      18.692                 False       NaN   
+            3                      18.700                 False       NaN   
+            4                      18.700                 False       NaN   
+            5                      18.724                 False       NaN   
+            6                      18.708                  True       NaN   
+            7                      18.712                  True       NaN   
+            8                      18.684                  True       NaN   
+            9                      18.704                  True       NaN   
+            10                     18.712                  True       NaN   
+            11                     18.716                  True       NaN   
+            12                     18.692                  True       NaN   
+            13                     18.708                  True       NaN   
+            14                     18.720                  True       NaN   
+            15                     18.708                  True       NaN   
+            16                     18.743                  True       NaN   
+            17                     18.696                  True       NaN   
+            18                     18.696                  True       NaN   
+            19                     18.692                  True       NaN   
+            20                     18.700                  True       NaN   
+            21                     18.676                  True       NaN   
+            22                     18.692                  True       NaN   
+            23                     18.680                  True       NaN   
+            24                     18.696                 False       NaN   
+            25                     18.684                 False       NaN   
+            26                     18.704                  True       NaN   
+            27                     18.704                  True       NaN   
+            28                     18.712                  True       NaN   
+            29                     18.712                  True       NaN   
+    ...                               ...                   ...       ...   
+            208                    18.535                 False       NaN   
+            209                    18.567                 False       NaN   
+            210                    18.578                 False       NaN   
+            211                    18.598                 False       NaN   
+            212                    18.590                  True       NaN   
+            213                    18.622                  True       NaN   
+            214                    18.645                 False       NaN   
+            215                    18.649                 False       NaN   
+            216                    18.645                 False       NaN   
+            217                    18.641                 False       NaN   
+            218                    18.665                 False       NaN   
+            219                    18.657                 False       NaN   
+            220                    18.688                 False       NaN   
+            221                    18.704                 False       NaN   
+            222                    18.704                 False       NaN   
+            223                    18.739                 False       NaN   
+            224                    18.731                 False       NaN   
+            225                    18.743                 False       NaN   
+            226                    18.810                 False       NaN   
+            227                    18.778                 False       NaN   
+            228                    18.869                 False       NaN   
+            229                    18.849                 False       NaN   
+            230                    18.837                 False       NaN   
+            231                    18.822                 False       NaN   
+            232                    18.802                 False       NaN   
+            233                    18.798                 False       NaN   
+            234                    18.782                 False       NaN   
+            235                    18.763                 False       NaN   
+            236                    18.771                 False       NaN   
+            237                    18.802                 False       NaN   
+    
+                 Calibrated Salinity  Salinity Stable  pH  Calibrated pH  \
+    ride_id                                                                
+    16083   0                    NaN              NaN NaN            NaN   
+            1                    NaN              NaN NaN            NaN   
+            2                    NaN              NaN NaN            NaN   
+            3                    NaN              NaN NaN            NaN   
+            4                    NaN              NaN NaN            NaN   
+            5                    NaN              NaN NaN            NaN   
+            6                    NaN              NaN NaN            NaN   
+            7                    NaN              NaN NaN            NaN   
+            8                    NaN              NaN NaN            NaN   
+            9                    NaN              NaN NaN            NaN   
+            10                   NaN              NaN NaN            NaN   
+            11                   NaN              NaN NaN            NaN   
+            12                   NaN              NaN NaN            NaN   
+            13                   NaN              NaN NaN            NaN   
+            14                   NaN              NaN NaN            NaN   
+            15                   NaN              NaN NaN            NaN   
+            16                   NaN              NaN NaN            NaN   
+            17                   NaN              NaN NaN            NaN   
+            18                   NaN              NaN NaN            NaN   
+            19                   NaN              NaN NaN            NaN   
+            20                   NaN              NaN NaN            NaN   
+            21                   NaN              NaN NaN            NaN   
+            22                   NaN              NaN NaN            NaN   
+            23                   NaN              NaN NaN            NaN   
+            24                   NaN              NaN NaN            NaN   
+            25                   NaN              NaN NaN            NaN   
+            26                   NaN              NaN NaN            NaN   
+            27                   NaN              NaN NaN            NaN   
+            28                   NaN              NaN NaN            NaN   
+            29                   NaN              NaN NaN            NaN   
+    ...                          ...              ...  ..            ...   
+            208                  NaN              NaN NaN            NaN   
+            209                  NaN              NaN NaN            NaN   
+            210                  NaN              NaN NaN            NaN   
+            211                  NaN              NaN NaN            NaN   
+            212                  NaN              NaN NaN            NaN   
+            213                  NaN              NaN NaN            NaN   
+            214                  NaN              NaN NaN            NaN   
+            215                  NaN              NaN NaN            NaN   
+            216                  NaN              NaN NaN            NaN   
+            217                  NaN              NaN NaN            NaN   
+            218                  NaN              NaN NaN            NaN   
+            219                  NaN              NaN NaN            NaN   
+            220                  NaN              NaN NaN            NaN   
+            221                  NaN              NaN NaN            NaN   
+            222                  NaN              NaN NaN            NaN   
+            223                  NaN              NaN NaN            NaN   
+            224                  NaN              NaN NaN            NaN   
+            225                  NaN              NaN NaN            NaN   
+            226                  NaN              NaN NaN            NaN   
+            227                  NaN              NaN NaN            NaN   
+            228                  NaN              NaN NaN            NaN   
+            229                  NaN              NaN NaN            NaN   
+            230                  NaN              NaN NaN            NaN   
+            231                  NaN              NaN NaN            NaN   
+            232                  NaN              NaN NaN            NaN   
+            233                  NaN              NaN NaN            NaN   
+            234                  NaN              NaN NaN            NaN   
+            235                  NaN              NaN NaN            NaN   
+            236                  NaN              NaN NaN            NaN   
+            237                  NaN              NaN NaN            NaN   
+    
+                 pH Stable  
+    ride_id                 
+    16083   0          NaN  
+            1          NaN  
+            2          NaN  
+            3          NaN  
+            4          NaN  
+            5          NaN  
+            6          NaN  
+            7          NaN  
+            8          NaN  
+            9          NaN  
+            10         NaN  
+            11         NaN  
+            12         NaN  
+            13         NaN  
+            14         NaN  
+            15         NaN  
+            16         NaN  
+            17         NaN  
+            18         NaN  
+            19         NaN  
+            20         NaN  
+            21         NaN  
+            22         NaN  
+            23         NaN  
+            24         NaN  
+            25         NaN  
+            26         NaN  
+            27         NaN  
+            28         NaN  
+            29         NaN  
+    ...                ...  
+            208        NaN  
+            209        NaN  
+            210        NaN  
+            211        NaN  
+            212        NaN  
+            213        NaN  
+            214        NaN  
+            215        NaN  
+            216        NaN  
+            217        NaN  
+            218        NaN  
+            219        NaN  
+            220        NaN  
+            221        NaN  
+            222        NaN  
+            223        NaN  
+            224        NaN  
+            225        NaN  
+            226        NaN  
+            227        NaN  
+            228        NaN  
+            229        NaN  
+            230        NaN  
+            231        NaN  
+            232        NaN  
+            233        NaN  
+            234        NaN  
+            235        NaN  
+            236        NaN  
+            237        NaN  
+    
+    [238 rows x 14 columns]
+
+
+## Make copy of motion data
+
+
+```python
+#print(motion_df)
+
+saved_copy_motion_df = motion_df.copy(deep=True) #make a copy of the dataframe with raw data
+
+print(saved_copy_motion_df)
 
 #Drop the "nan" values from the columns that we care about. 
 dropped_motion_df = motion_df.dropna(subset=['Time', 'IMU A1', 'IMU A2', 'IMU A3', 'IMU G1', 'IMU G2', 'IMU G3', 'IMU M1', 
                                             'IMU M2', 'IMU M3'])
-#Can test that this works by printing this one:
-#dropped_motion_df = motion_df.dropna(subset=['Time', 'IMU A1', 'IMU A2', 'IMU A3', 'Latitude'])
-#print(dropped_df)
+print(dropped_motion_df)
+```
 
+                                             UTC       Time  IMU A1  IMU A2  \
+    ride_id                                                                   
+    16083   0     2019-05-15T16:11:51.2410+00:00  762168371   -59.0   505.0   
+            1     2019-05-15T16:11:51.4940+00:00  762168623   -56.0   493.0   
+            2     2019-05-15T16:11:51.7460+00:00  762168873   -60.0   524.0   
+            3     2019-05-15T16:11:51.9990+00:00  762169125   -58.0   551.0   
+            4     2019-05-15T16:11:52.2510+00:00  762169375   -57.0   519.0   
+            5     2019-05-15T16:11:52.5030+00:00  762169625   -56.0   450.0   
+            6     2019-05-15T16:11:52.7540+00:00  762169875   -57.0   439.0   
+            7     2019-05-15T16:11:53.0070+00:00  762170126   -56.0   497.0   
+            8     2019-05-15T16:11:53.2580+00:00  762170376   -59.0   506.0   
+            9     2019-05-15T16:11:53.5110+00:00  762170627   -57.0   501.0   
+            10    2019-05-15T16:11:53.7630+00:00  762170877   -59.0   499.0   
+            11    2019-05-15T16:11:54.0140+00:00  762171127   -60.0   502.0   
+            12    2019-05-15T16:11:54.2680+00:00  762171379   -59.0   446.0   
+            13    2019-05-15T16:11:54.5190+00:00  762171629   -56.0   478.0   
+            14    2019-05-15T16:11:54.7710+00:00  762171879   -59.0   535.0   
+            15    2019-05-15T16:11:55.0240+00:00  762172130   -59.0   553.0   
+            16    2019-05-15T16:11:55.2670+00:00  762172372   -60.0   520.0   
+            17    2019-05-15T16:11:55.5200+00:00  762172623   -61.0   567.0   
+            18    2019-05-15T16:11:55.7710+00:00  762172873   -63.0   589.0   
+            19    2019-05-15T16:11:56.0250+00:00  762173125   -64.0   601.0   
+            20    2019-05-15T16:11:56.2770+00:00  762173375   -62.0   510.0   
+            21    2019-05-15T16:11:56.5290+00:00  762173626   -59.0   470.0   
+            22    2019-05-15T16:11:56.7810+00:00  762173876   -60.0   537.0   
+            23    2019-05-15T16:11:57.0330+00:00  762174127   -56.0   457.0   
+            24    2019-05-15T16:11:57.2850+00:00  762174377   -56.0   421.0   
+            25    2019-05-15T16:11:57.5370+00:00  762174627   -58.0   456.0   
+            26    2019-05-15T16:11:57.7880+00:00  762174877   -63.0   527.0   
+            27    2019-05-15T16:11:58.0410+00:00  762175128   -59.0   492.0   
+            28    2019-05-15T16:11:58.2940+00:00  762175379   -57.0   480.0   
+            29    2019-05-15T16:11:58.5460+00:00  762175630   -56.0   440.0   
+    ...                                      ...        ...     ...     ...   
+            6440  2019-05-15T16:35:41.0010+00:00  763589006   465.0    42.0   
+            6441  2019-05-15T16:35:41.2040+00:00  763589207   495.0    48.0   
+            6442  2019-05-15T16:35:41.4050+00:00  763589407   482.0    72.0   
+            6443  2019-05-15T16:35:41.6070+00:00  763589608   511.0    47.0   
+            6444  2019-05-15T16:35:41.8090+00:00  763589808   540.0    22.0   
+            6445  2019-05-15T16:35:42.0110+00:00  763590009   546.0   -31.0   
+            6446  2019-05-15T16:35:42.2120+00:00  763590209   547.0   -69.0   
+            6447  2019-05-15T16:35:42.4130+00:00  763590409   486.0   -21.0   
+            6448  2019-05-15T16:35:42.6160+00:00  763590610   453.0   -31.0   
+            6449  2019-05-15T16:35:42.8160+00:00  763590809   445.0   -22.0   
+            6450  2019-05-15T16:35:43.0170+00:00  763591009   431.0   -12.0   
+            6451  2019-05-15T16:35:43.2190+00:00  763591209   440.0   -29.0   
+            6452  2019-05-15T16:35:43.4200+00:00  763591409   477.0     5.0   
+            6453  2019-05-15T16:35:43.6220+00:00  763591610   465.0   -35.0   
+            6454  2019-05-15T16:35:43.8240+00:00  763591811   465.0   -38.0   
+            6455  2019-05-15T16:35:44.0260+00:00  763592011   474.0   -77.0   
+            6456  2019-05-15T16:35:44.2270+00:00  763592211   475.0   -15.0   
+            6457  2019-05-15T16:35:44.4290+00:00  763592412   509.0   -13.0   
+            6458  2019-05-15T16:35:44.6310+00:00  763592612   520.0    -3.0   
+            6459  2019-05-15T16:35:44.8320+00:00  763592812   500.0  -308.0   
+            6460  2019-05-15T16:35:45.0000+00:00  763592979     NaN     NaN   
+            6461  2019-05-15T16:35:45.0340+00:00  763593013   533.0    -5.0   
+            6462  2019-05-15T16:35:45.2370+00:00  763593214   544.0   -18.0   
+            6463  2019-05-15T16:35:45.4290+00:00  763593405   529.0   -21.0   
+            6464  2019-05-15T16:35:45.6300+00:00  763593605   542.0   -20.0   
+            6465  2019-05-15T16:35:45.8310+00:00  763593805   549.0   -93.0   
+            6466  2019-05-15T16:35:46.0330+00:00  763594005   521.0   -29.0   
+            6467  2019-05-15T16:35:46.2350+00:00  763594206   522.0   -22.0   
+            6468  2019-05-15T16:35:46.4370+00:00  763594407   499.0   -17.0   
+            6469  2019-05-15T16:35:46.6390+00:00  763594608   421.0   371.0   
+    
+                  IMU A3  IMU G1  IMU G2  IMU G3  IMU M1  IMU M2  IMU M3  \
+    ride_id                                                                
+    16083   0       63.0     3.0    15.0    56.0    29.0  -145.0   197.0   
+            1       62.0   -68.0   -14.0    65.0    12.0  -148.0   194.0   
+            2       87.0   -27.0   -12.0    23.0    16.0  -150.0   188.0   
+            3       97.0    66.0    22.0   -84.0    15.0  -161.0   177.0   
+            4       91.0     6.0    30.0  -103.0    29.0  -139.0   187.0   
+            5       82.0   -36.0    34.0   -31.0    37.0  -141.0   185.0   
+            6       78.0    28.0    36.0    74.0    36.0  -148.0   192.0   
+            7       63.0    27.0    25.0   107.0    28.0  -138.0   200.0   
+            8       76.0  -103.0     3.0     0.0    23.0  -155.0   195.0   
+            9       89.0    -1.0    26.0   -36.0    26.0  -154.0   184.0   
+            10      88.0    77.0    48.0   -38.0    28.0  -144.0   184.0   
+            11      77.0    -4.0    36.0   -31.0    26.0  -142.0   194.0   
+            12      63.0   -59.0    11.0    32.0    37.0  -145.0   187.0   
+            13      75.0   -42.0    -5.0   104.0    23.0  -155.0   181.0   
+            14      87.0    29.0     2.0    90.0    18.0  -158.0   178.0   
+            15      99.0    14.0    22.0   -77.0    18.0  -156.0   180.0   
+            16      87.0     3.0    22.0   -32.0    17.0  -153.0   191.0   
+            17      93.0     2.0    28.0   -30.0    29.0  -151.0   179.0   
+            18      97.0     9.0    30.0    16.0    26.0  -150.0   186.0   
+            19      81.0    52.0    35.0    13.0    26.0  -148.0   188.0   
+            20      71.0    -3.0    12.0    22.0    26.0  -146.0   190.0   
+            21      81.0    -6.0     0.0    46.0    19.0  -145.0   195.0   
+            22      91.0    36.0    18.0    28.0    26.0  -152.0   190.0   
+            23      70.0   -18.0    22.0   -22.0    18.0  -144.0   200.0   
+            24      67.0   -55.0    13.0   -25.0    24.0  -150.0   194.0   
+            25      72.0    -8.0     3.0    27.0    25.0  -145.0   187.0   
+            26      90.0   -12.0     6.0    24.0    23.0  -147.0   175.0   
+            27      81.0   -19.0    19.0   -23.0    23.0  -147.0   181.0   
+            28      77.0   -33.0    22.0   -63.0    33.0  -153.0   181.0   
+            29      73.0   -24.0    21.0   -57.0    33.0  -141.0   177.0   
+    ...              ...     ...     ...     ...     ...     ...     ...   
+            6440   230.0    38.0    24.0   -28.0  -219.0    43.0  -133.0   
+            6441   213.0    -3.0    18.0     0.0  -221.0    39.0  -123.0   
+            6442   209.0   -12.0    10.0    75.0  -220.0    44.0  -120.0   
+            6443   194.0   -56.0   -12.0   151.0  -225.0    49.0  -123.0   
+            6444   167.0   -55.0   -26.0   163.0  -230.0    70.0  -126.0   
+            6445   147.0   -34.0   -23.0    88.0  -234.0    80.0  -124.0   
+            6446   137.0    49.0    25.0     3.0  -238.0    94.0  -112.0   
+            6447   127.0  -106.0    -8.0   -62.0  -241.0    89.0  -123.0   
+            6448   118.0  -117.0    -4.0   -61.0  -250.0    88.0  -118.0   
+            6449   127.0    30.0   -15.0   -10.0  -245.0    93.0  -111.0   
+            6450   127.0   -78.0   -20.0     7.0  -246.0    92.0  -110.0   
+            6451   125.0    21.0   -27.0    65.0  -255.0    91.0  -105.0   
+            6452   139.0   -59.0     3.0    49.0  -256.0   100.0   -96.0   
+            6453   142.0  -157.0     5.0    -2.0  -250.0   112.0  -100.0   
+            6454   123.0  -291.0    26.0   -31.0  -250.0   130.0  -100.0   
+            6455   130.0   -31.0    10.0   -61.0  -255.0   131.0  -103.0   
+            6456   142.0    11.0    23.0   -57.0  -255.0   125.0  -105.0   
+            6457   136.0    25.0    17.0   -16.0  -259.0   125.0   -97.0   
+            6458   137.0   -32.0     0.0    24.0  -249.0   113.0   -93.0   
+            6459   156.0    39.0     4.0    26.0  -259.0   121.0   -89.0   
+            6460     NaN     NaN     NaN     NaN     NaN     NaN     NaN   
+            6461   122.0   -19.0    -8.0    57.0  -262.0   120.0   -92.0   
+            6462   101.0   -26.0     4.0    36.0  -261.0   129.0   -93.0   
+            6463   124.0     2.0    21.0    -3.0  -261.0   129.0   -93.0   
+            6464   107.0    -3.0    26.0   -24.0  -267.0   125.0   -99.0   
+            6465    82.0   -29.0    30.0   -44.0  -257.0   119.0   -93.0   
+            6466    97.0    21.0    29.0   -38.0  -269.0   119.0   -99.0   
+            6467   108.0     0.0    12.0   -22.0  -266.0   120.0  -100.0   
+            6468    97.0   -17.0     0.0     5.0  -255.0   121.0   -93.0   
+            6469    45.0    88.0     4.0    46.0  -272.0   112.0   -90.0   
+    
+                   Latitude   Longitude  
+    ride_id                              
+    16083   0           NaN         NaN  
+            1           NaN         NaN  
+            2           NaN         NaN  
+            3           NaN         NaN  
+            4           NaN         NaN  
+            5           NaN         NaN  
+            6           NaN         NaN  
+            7           NaN         NaN  
+            8           NaN         NaN  
+            9           NaN         NaN  
+            10          NaN         NaN  
+            11          NaN         NaN  
+            12          NaN         NaN  
+            13          NaN         NaN  
+            14          NaN         NaN  
+            15          NaN         NaN  
+            16          NaN         NaN  
+            17          NaN         NaN  
+            18          NaN         NaN  
+            19          NaN         NaN  
+            20          NaN         NaN  
+            21          NaN         NaN  
+            22          NaN         NaN  
+            23          NaN         NaN  
+            24          NaN         NaN  
+            25          NaN         NaN  
+            26          NaN         NaN  
+            27          NaN         NaN  
+            28          NaN         NaN  
+            29          NaN         NaN  
+    ...                 ...         ...  
+            6440        NaN         NaN  
+            6441        NaN         NaN  
+            6442        NaN         NaN  
+            6443        NaN         NaN  
+            6444        NaN         NaN  
+            6445        NaN         NaN  
+            6446        NaN         NaN  
+            6447        NaN         NaN  
+            6448        NaN         NaN  
+            6449        NaN         NaN  
+            6450        NaN         NaN  
+            6451        NaN         NaN  
+            6452        NaN         NaN  
+            6453        NaN         NaN  
+            6454        NaN         NaN  
+            6455        NaN         NaN  
+            6456        NaN         NaN  
+            6457        NaN         NaN  
+            6458        NaN         NaN  
+            6459        NaN         NaN  
+            6460  3286983.0 -11726667.0  
+            6461        NaN         NaN  
+            6462        NaN         NaN  
+            6463        NaN         NaN  
+            6464        NaN         NaN  
+            6465        NaN         NaN  
+            6466        NaN         NaN  
+            6467        NaN         NaN  
+            6468        NaN         NaN  
+            6469        NaN         NaN  
+    
+    [6470 rows x 13 columns]
+                                             UTC       Time  IMU A1  IMU A2  \
+    ride_id                                                                   
+    16083   0     2019-05-15T16:11:51.2410+00:00  762168371   -59.0   505.0   
+            1     2019-05-15T16:11:51.4940+00:00  762168623   -56.0   493.0   
+            2     2019-05-15T16:11:51.7460+00:00  762168873   -60.0   524.0   
+            3     2019-05-15T16:11:51.9990+00:00  762169125   -58.0   551.0   
+            4     2019-05-15T16:11:52.2510+00:00  762169375   -57.0   519.0   
+            5     2019-05-15T16:11:52.5030+00:00  762169625   -56.0   450.0   
+            6     2019-05-15T16:11:52.7540+00:00  762169875   -57.0   439.0   
+            7     2019-05-15T16:11:53.0070+00:00  762170126   -56.0   497.0   
+            8     2019-05-15T16:11:53.2580+00:00  762170376   -59.0   506.0   
+            9     2019-05-15T16:11:53.5110+00:00  762170627   -57.0   501.0   
+            10    2019-05-15T16:11:53.7630+00:00  762170877   -59.0   499.0   
+            11    2019-05-15T16:11:54.0140+00:00  762171127   -60.0   502.0   
+            12    2019-05-15T16:11:54.2680+00:00  762171379   -59.0   446.0   
+            13    2019-05-15T16:11:54.5190+00:00  762171629   -56.0   478.0   
+            14    2019-05-15T16:11:54.7710+00:00  762171879   -59.0   535.0   
+            15    2019-05-15T16:11:55.0240+00:00  762172130   -59.0   553.0   
+            16    2019-05-15T16:11:55.2670+00:00  762172372   -60.0   520.0   
+            17    2019-05-15T16:11:55.5200+00:00  762172623   -61.0   567.0   
+            18    2019-05-15T16:11:55.7710+00:00  762172873   -63.0   589.0   
+            19    2019-05-15T16:11:56.0250+00:00  762173125   -64.0   601.0   
+            20    2019-05-15T16:11:56.2770+00:00  762173375   -62.0   510.0   
+            21    2019-05-15T16:11:56.5290+00:00  762173626   -59.0   470.0   
+            22    2019-05-15T16:11:56.7810+00:00  762173876   -60.0   537.0   
+            23    2019-05-15T16:11:57.0330+00:00  762174127   -56.0   457.0   
+            24    2019-05-15T16:11:57.2850+00:00  762174377   -56.0   421.0   
+            25    2019-05-15T16:11:57.5370+00:00  762174627   -58.0   456.0   
+            26    2019-05-15T16:11:57.7880+00:00  762174877   -63.0   527.0   
+            27    2019-05-15T16:11:58.0410+00:00  762175128   -59.0   492.0   
+            28    2019-05-15T16:11:58.2940+00:00  762175379   -57.0   480.0   
+            29    2019-05-15T16:11:58.5460+00:00  762175630   -56.0   440.0   
+    ...                                      ...        ...     ...     ...   
+            6439  2019-05-15T16:35:40.8000+00:00  763588806   449.0    31.0   
+            6440  2019-05-15T16:35:41.0010+00:00  763589006   465.0    42.0   
+            6441  2019-05-15T16:35:41.2040+00:00  763589207   495.0    48.0   
+            6442  2019-05-15T16:35:41.4050+00:00  763589407   482.0    72.0   
+            6443  2019-05-15T16:35:41.6070+00:00  763589608   511.0    47.0   
+            6444  2019-05-15T16:35:41.8090+00:00  763589808   540.0    22.0   
+            6445  2019-05-15T16:35:42.0110+00:00  763590009   546.0   -31.0   
+            6446  2019-05-15T16:35:42.2120+00:00  763590209   547.0   -69.0   
+            6447  2019-05-15T16:35:42.4130+00:00  763590409   486.0   -21.0   
+            6448  2019-05-15T16:35:42.6160+00:00  763590610   453.0   -31.0   
+            6449  2019-05-15T16:35:42.8160+00:00  763590809   445.0   -22.0   
+            6450  2019-05-15T16:35:43.0170+00:00  763591009   431.0   -12.0   
+            6451  2019-05-15T16:35:43.2190+00:00  763591209   440.0   -29.0   
+            6452  2019-05-15T16:35:43.4200+00:00  763591409   477.0     5.0   
+            6453  2019-05-15T16:35:43.6220+00:00  763591610   465.0   -35.0   
+            6454  2019-05-15T16:35:43.8240+00:00  763591811   465.0   -38.0   
+            6455  2019-05-15T16:35:44.0260+00:00  763592011   474.0   -77.0   
+            6456  2019-05-15T16:35:44.2270+00:00  763592211   475.0   -15.0   
+            6457  2019-05-15T16:35:44.4290+00:00  763592412   509.0   -13.0   
+            6458  2019-05-15T16:35:44.6310+00:00  763592612   520.0    -3.0   
+            6459  2019-05-15T16:35:44.8320+00:00  763592812   500.0  -308.0   
+            6461  2019-05-15T16:35:45.0340+00:00  763593013   533.0    -5.0   
+            6462  2019-05-15T16:35:45.2370+00:00  763593214   544.0   -18.0   
+            6463  2019-05-15T16:35:45.4290+00:00  763593405   529.0   -21.0   
+            6464  2019-05-15T16:35:45.6300+00:00  763593605   542.0   -20.0   
+            6465  2019-05-15T16:35:45.8310+00:00  763593805   549.0   -93.0   
+            6466  2019-05-15T16:35:46.0330+00:00  763594005   521.0   -29.0   
+            6467  2019-05-15T16:35:46.2350+00:00  763594206   522.0   -22.0   
+            6468  2019-05-15T16:35:46.4370+00:00  763594407   499.0   -17.0   
+            6469  2019-05-15T16:35:46.6390+00:00  763594608   421.0   371.0   
+    
+                  IMU A3  IMU G1  IMU G2  IMU G3  IMU M1  IMU M2  IMU M3  \
+    ride_id                                                                
+    16083   0       63.0     3.0    15.0    56.0    29.0  -145.0   197.0   
+            1       62.0   -68.0   -14.0    65.0    12.0  -148.0   194.0   
+            2       87.0   -27.0   -12.0    23.0    16.0  -150.0   188.0   
+            3       97.0    66.0    22.0   -84.0    15.0  -161.0   177.0   
+            4       91.0     6.0    30.0  -103.0    29.0  -139.0   187.0   
+            5       82.0   -36.0    34.0   -31.0    37.0  -141.0   185.0   
+            6       78.0    28.0    36.0    74.0    36.0  -148.0   192.0   
+            7       63.0    27.0    25.0   107.0    28.0  -138.0   200.0   
+            8       76.0  -103.0     3.0     0.0    23.0  -155.0   195.0   
+            9       89.0    -1.0    26.0   -36.0    26.0  -154.0   184.0   
+            10      88.0    77.0    48.0   -38.0    28.0  -144.0   184.0   
+            11      77.0    -4.0    36.0   -31.0    26.0  -142.0   194.0   
+            12      63.0   -59.0    11.0    32.0    37.0  -145.0   187.0   
+            13      75.0   -42.0    -5.0   104.0    23.0  -155.0   181.0   
+            14      87.0    29.0     2.0    90.0    18.0  -158.0   178.0   
+            15      99.0    14.0    22.0   -77.0    18.0  -156.0   180.0   
+            16      87.0     3.0    22.0   -32.0    17.0  -153.0   191.0   
+            17      93.0     2.0    28.0   -30.0    29.0  -151.0   179.0   
+            18      97.0     9.0    30.0    16.0    26.0  -150.0   186.0   
+            19      81.0    52.0    35.0    13.0    26.0  -148.0   188.0   
+            20      71.0    -3.0    12.0    22.0    26.0  -146.0   190.0   
+            21      81.0    -6.0     0.0    46.0    19.0  -145.0   195.0   
+            22      91.0    36.0    18.0    28.0    26.0  -152.0   190.0   
+            23      70.0   -18.0    22.0   -22.0    18.0  -144.0   200.0   
+            24      67.0   -55.0    13.0   -25.0    24.0  -150.0   194.0   
+            25      72.0    -8.0     3.0    27.0    25.0  -145.0   187.0   
+            26      90.0   -12.0     6.0    24.0    23.0  -147.0   175.0   
+            27      81.0   -19.0    19.0   -23.0    23.0  -147.0   181.0   
+            28      77.0   -33.0    22.0   -63.0    33.0  -153.0   181.0   
+            29      73.0   -24.0    21.0   -57.0    33.0  -141.0   177.0   
+    ...              ...     ...     ...     ...     ...     ...     ...   
+            6439   226.0    52.0    24.0   -26.0  -225.0    51.0  -131.0   
+            6440   230.0    38.0    24.0   -28.0  -219.0    43.0  -133.0   
+            6441   213.0    -3.0    18.0     0.0  -221.0    39.0  -123.0   
+            6442   209.0   -12.0    10.0    75.0  -220.0    44.0  -120.0   
+            6443   194.0   -56.0   -12.0   151.0  -225.0    49.0  -123.0   
+            6444   167.0   -55.0   -26.0   163.0  -230.0    70.0  -126.0   
+            6445   147.0   -34.0   -23.0    88.0  -234.0    80.0  -124.0   
+            6446   137.0    49.0    25.0     3.0  -238.0    94.0  -112.0   
+            6447   127.0  -106.0    -8.0   -62.0  -241.0    89.0  -123.0   
+            6448   118.0  -117.0    -4.0   -61.0  -250.0    88.0  -118.0   
+            6449   127.0    30.0   -15.0   -10.0  -245.0    93.0  -111.0   
+            6450   127.0   -78.0   -20.0     7.0  -246.0    92.0  -110.0   
+            6451   125.0    21.0   -27.0    65.0  -255.0    91.0  -105.0   
+            6452   139.0   -59.0     3.0    49.0  -256.0   100.0   -96.0   
+            6453   142.0  -157.0     5.0    -2.0  -250.0   112.0  -100.0   
+            6454   123.0  -291.0    26.0   -31.0  -250.0   130.0  -100.0   
+            6455   130.0   -31.0    10.0   -61.0  -255.0   131.0  -103.0   
+            6456   142.0    11.0    23.0   -57.0  -255.0   125.0  -105.0   
+            6457   136.0    25.0    17.0   -16.0  -259.0   125.0   -97.0   
+            6458   137.0   -32.0     0.0    24.0  -249.0   113.0   -93.0   
+            6459   156.0    39.0     4.0    26.0  -259.0   121.0   -89.0   
+            6461   122.0   -19.0    -8.0    57.0  -262.0   120.0   -92.0   
+            6462   101.0   -26.0     4.0    36.0  -261.0   129.0   -93.0   
+            6463   124.0     2.0    21.0    -3.0  -261.0   129.0   -93.0   
+            6464   107.0    -3.0    26.0   -24.0  -267.0   125.0   -99.0   
+            6465    82.0   -29.0    30.0   -44.0  -257.0   119.0   -93.0   
+            6466    97.0    21.0    29.0   -38.0  -269.0   119.0   -99.0   
+            6467   108.0     0.0    12.0   -22.0  -266.0   120.0  -100.0   
+            6468    97.0   -17.0     0.0     5.0  -255.0   121.0   -93.0   
+            6469    45.0    88.0     4.0    46.0  -272.0   112.0   -90.0   
+    
+                  Latitude  Longitude  
+    ride_id                            
+    16083   0          NaN        NaN  
+            1          NaN        NaN  
+            2          NaN        NaN  
+            3          NaN        NaN  
+            4          NaN        NaN  
+            5          NaN        NaN  
+            6          NaN        NaN  
+            7          NaN        NaN  
+            8          NaN        NaN  
+            9          NaN        NaN  
+            10         NaN        NaN  
+            11         NaN        NaN  
+            12         NaN        NaN  
+            13         NaN        NaN  
+            14         NaN        NaN  
+            15         NaN        NaN  
+            16         NaN        NaN  
+            17         NaN        NaN  
+            18         NaN        NaN  
+            19         NaN        NaN  
+            20         NaN        NaN  
+            21         NaN        NaN  
+            22         NaN        NaN  
+            23         NaN        NaN  
+            24         NaN        NaN  
+            25         NaN        NaN  
+            26         NaN        NaN  
+            27         NaN        NaN  
+            28         NaN        NaN  
+            29         NaN        NaN  
+    ...                ...        ...  
+            6439       NaN        NaN  
+            6440       NaN        NaN  
+            6441       NaN        NaN  
+            6442       NaN        NaN  
+            6443       NaN        NaN  
+            6444       NaN        NaN  
+            6445       NaN        NaN  
+            6446       NaN        NaN  
+            6447       NaN        NaN  
+            6448       NaN        NaN  
+            6449       NaN        NaN  
+            6450       NaN        NaN  
+            6451       NaN        NaN  
+            6452       NaN        NaN  
+            6453       NaN        NaN  
+            6454       NaN        NaN  
+            6455       NaN        NaN  
+            6456       NaN        NaN  
+            6457       NaN        NaN  
+            6458       NaN        NaN  
+            6459       NaN        NaN  
+            6461       NaN        NaN  
+            6462       NaN        NaN  
+            6463       NaN        NaN  
+            6464       NaN        NaN  
+            6465       NaN        NaN  
+            6466       NaN        NaN  
+            6467       NaN        NaN  
+            6468       NaN        NaN  
+            6469       NaN        NaN  
+    
+    [6203 rows x 13 columns]
+
+
+# Calculate time offsets, and normalize columns
+
+
+```python
+# To store time elapsed between each measurement, and time offset from 0s
 time_e_list = []
 time_o_list = []
 
@@ -11200,6 +12205,7 @@ imuM2_array_nans = np.array(dropped_motion_df.loc[:,"IMU M2"], dtype=float)
 imu_array_M2 = []
 imuM3_array_nans = np.array(dropped_motion_df.loc[:,"IMU M3"], dtype=float)
 imu_array_M3 = []
+
 
 #Get all the times and imus where time, imu a1, imu a2, and imu a3 are NOT nan values:
 for t,x,y,z,a,b,c,d,e,f in zip(time_array_nans, imuA1_array_nans, imuA2_array_nans, imuA3_array_nans, imuG1_array_nans, 
@@ -11254,68 +12260,63 @@ del(imu_array_M1[-1])
 del(imu_array_M2[-1])
 del(imu_array_M3[-1])
     
-#print(len(time_e_list))
-#print(len(time_o_list))
-#print(len(imu_array_A1))
-#print(len(imu_array_A2))
-#print(len(imu_array_A3))
-#print(len(imu_array_G1))
-#print(len(imu_array_G2))
-#print(len(imu_array_G3))
-#print(len(imu_array_M1))
-#print(len(imu_array_M2))
-#print(len(imu_array_M3))
-print("Done.")
+print(len(time_e_list))
+print(len(time_o_list))
+print(len(imu_array_A1))
+print(len(imu_array_A2))
+print(len(imu_array_A3))
+print(len(imu_array_G1))
+print(len(imu_array_G2))
+print(len(imu_array_G3))
+print(len(imu_array_M1))
+print(len(imu_array_M2))
+print(len(imu_array_M3))
+CheckLength = len(time_e_list) + len(time_o_list) + len(imu_array_A1) + len(imu_array_A2) + len(imu_array_A3) + len(imu_array_G1) + len(imu_array_G2) + len(imu_array_G3) + len(imu_array_M1)+ len(imu_array_M2) + len(imu_array_M3)
+
+if CheckLength//11 == len(time_e_list):
+    print("All columns are matching!")
 ```
 
-    Done.
+    6202
+    6202
+    6202
+    6202
+    6202
+    6202
+    6202
+    6202
+    6202
+    6202
+    6202
+    All columns are matching!
 
+
+# Convert raw units to actual units (acc to [m/s^2]) and (time to [s])
 
 
 ```python
-## Convert raw units to actual units (acc to [m/s^2]) and (time to [s])
 #Raw acceleration constant 512 = 1g (accelerometer's measured force due to gravity)
 g_const = 512
-gyro_const = 8.2      # Raw gyrscope constant 8.2 bits per degree
 
-gravity = 9.80665     # Approximate measurement for gravity
+#Approximate measurement for gravity:
+gravity = 9.80665
 
 # Correct the IMU Acceleration columns into units of meters
-# Dividing by 512 is equivalent to muliplying by 4 to correct the bit shifting by 2 places and dividing by 2048 to convert bits to G's
-# Multiplying by the 9.81 afterwards is simply to convert G's into m/s^2
-
 def convert_acc_units(acc_array):
     ret_array = []
     for a in acc_array:
-        #Acceleration is now in m/s^2, need to subtract gravity from vertical axis. (??) --> Not yet, we'll do it later on
-        new_a = a / g_const * gravity# - gravity
+        #Acceleration is now in m/s^2, need to subtract gravity from vertical axis. (??)
+        new_a = a / g_const * gravity
         ret_array.append(new_a)
     return ret_array
 
-imuA1_array = convert_acc_units(imu_array_A1) #new units in m/s^2
-imuA2_array = convert_acc_units(imu_array_A2) #new units in m/s^2
-imuA3_array = convert_acc_units(imu_array_A3) #new units in m/s^2
+imu1_array = convert_acc_units(imu_array_A1) #new units in m/s^2
+imu2_array = convert_acc_units(imu_array_A2) #new units in m/s^2
+imu3_array = convert_acc_units(imu_array_A3) #new units in m/s^2
 
-##To check:
-#for x,y in zip(imuA2_array, imu_array_A2):
-    #print(x,y)
-    
-def convert_gyr_units(gyr_array):
-    ret_array = []
-    for g in gyr_array:
-        # Gyroscopic Rotation converts to deg/s
-        new_g = g / gyro_const
-        ret_array.append(new_g)
-    return ret_array
-
-imuG1_array_not_cal = convert_gyr_units(imu_array_G1) #new units in deg/s (will need to be rads for some later functions)
-imuG2_array_not_cal = convert_gyr_units(imu_array_G2)
-imuG3_array_not_cal = convert_gyr_units(imu_array_G3)
-
-#To check:
-#for x,y in zip(imuG2_array, imu_array_G2):
-    #print(x,y)
-    
+# To check:
+#for x,y in zip(imu2_array, imu_array_A2):
+#   print(x,y)
     
 def convert_time_units(time_array):
     ret_array = []
@@ -11327,239 +12328,39 @@ def convert_time_units(time_array):
 time_o_array = convert_time_units(time_o_list) #new units in seconds
 time_e_array = convert_time_units(time_e_list) #new units in seconds
 
-##To check:
-#for t in time_e_array:
+# To check:
+# for t in time_e_array:
 #    print(t)
-
-print(len(time_e_array))
-print(len(time_e_list))
-print(len(imuA2_array))
-
-#print(imuA1_array)
-#print(rotmat.R(imuA1_array, ___))
-
-plt.plot(time_e_array, imuA1_array)
-plt.show()
-plt.plot(time_e_array, imuA2_array)
-plt.show()
-plt.plot(time_e_array, imuA3_array)
-plt.show()
-#print("Gyro_plot:")
-#plt.plot(time_e_array, imuG2_array)
-#plt.show()
-
-#print("Gyro_plot:")
-#plt.plot(time_e_array, imuG1_array_not_cal)
-#plt.show()
-#print("Gyro_plot:")
-#plt.plot(time_e_array, imuG1_array)
-#plt.show()
-#print("Gyro_plot:")
-#plt.plot(time_e_array, imuG2_array_not_cal)
-#plt.show()
-#print("Gyro_plot:")
-#plt.plot(time_e_array, imuG2_array)
-#plt.show()
-#print("Gyro_plot:")
-#plt.plot(time_e_array, imuG3_array_not_cal)
-#plt.show()
-#print("Gyro_plot:")
-#plt.plot(time_e_array, imuG3_array)
-#plt.show()
-
-#print("Why are the y-axis values so small?")
+print("Done!")
 ```
 
-    5648
-    5648
-    5648
+    Done!
 
 
-
-![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_6_1.png)
-
-
-
-![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_6_2.png)
-
-
-
-![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_6_3.png)
-
+# Calculate and plot magnitude of acceleration on X plane
 
 
 ```python
-def adaptive_gyroscope_calibration(gyr, thresh):
-    # Takes in gyroscope array [1xN] and a threshold value in deg/s
-    print("The current threshold value is:",thresh)       # Prints the threshold
-    ret_array = gyr.copy()                            # Initialize the calibrated return array (which will be calibrated and returned)
-    calibration_constant = 0                              # Initialize loop variables
-    last_touched_value = 0
-    calibration_was_attempted = 0
-    current = 0
-    #calibrations_completed = 0
-    calarray_pos = np.zeros(shape=(500,1))                  #Initialize an array to store calibration constant positions in (made excessively large for longer sessions)
-    calarray_constants = np.zeros(shape=(500,1))            #Initialize an array to store calibration constant values
-    print("Total rows of data:", len(gyr))
-    
-    calibration_was_attempted = 0     # Reset all state variables
-    last_touched_value = 0
-    calibrations_completed = 0
-    current = 0                       # Reset iterator
-    while current < len(gyr) - 100:
-    #for current in range(len(gyr)):
-        calibration_was_attempted = 0                 #Reset the state of calibration attempted
-        curr_pos = gyr[current]
-        next_pos = gyr[current+1]
-        difference = next_pos - curr_pos          #Find the delta between current and next value
-        
-        if (difference < thresh) and (difference > -1*thresh):   #If the delta is within the threshold:
-            calibration_was_attempted = 1                        #Change state: calibration_was_attempted to true
-            start_average = current                              #Mark the start of a potential averaging window
-            end_average = current+1                              #Initialize the end of a potential averaging window (size 1 to be safe)
-            next_seven_fail = 0                                  #Initialize variable to tell if next 7 deltas were within threshold
-            end_of_deltas = 0                                    #Initialize variable to tell when delta is no longer within threshold
-            final_sev_check_pos = 0                              #Initialize variable to hold marker at the last seven check position
-           
-            for seven_check in range(7):                                       # Check the next 7 deltas (1/4 second @ 30Hz) to get min window
-                sev_check_curr_pos = gyr[current+seven_check+1]
-                sev_check_next_pos = gyr[current+seven_check+2]
-                sev_check_difference = sev_check_next_pos - sev_check_curr_pos
-                if (sev_check_difference > thresh) or (sev_check_difference < -1*thresh):  # If at any point a delta is not within threshold, then stop and start over
-                    next_seven_fail = 1                         #Change failure status of seven_check to TRUE
-                    final_sev_check_pos = current+seven_check+1
-                    last_touched_value = current+seven_check+1  #Update the last_touched_value by the loop
-                    break                                       #Break out of the loop and restart
-                final_sev_check_pos = current+seven_check+1     #Update the last position in seven_check
-                end_average = final_sev_check_pos               #Update the end of the averaging window
-                last_touched_value = end_average                #Update the last touched value
-            
-            if next_seven_fail == 0:                      #If the next seven deltas are within threshold, continue looking for last valid delta (if seven_check failed, then this loop shouldn't run)
-                iterator = 0
-                while (end_of_deltas == 0) and (not (gyr[final_sev_check_pos+iterator] is None)):
-                    #while we haven't found the last valid delta, AND the next value isn't empty/DNE
-                    if final_sev_check_pos+iterator+1 >= len(gyr):
-                        end_of_deltas = 1
-                        end_average = final_sev_check_pos+iterator
-                        last_touched_value = end_average
-                    else:
-                        finding_end_curr_pos = gyr[final_sev_check_pos+iterator]
-                        finding_end_next_pos = gyr[final_sev_check_pos+iterator+1]
-                        finding_end_difference = finding_end_next_pos - finding_end_curr_pos
-                        if (finding_end_difference >= thresh) or (finding_end_difference <= -1*thresh):      #if difference is outside threshold, enter "end found" state
-                            end_of_deltas = 1                                     #Set "end found" state to true
-                            end_average = final_sev_check_pos+iterator            #Mark ending of window with the last valid delta position
-                            last_touched_value = end_average                      #Update the last touched value
-                            break
-                        iterator += 1
-                averaging_pos = start_average
-                total_sum = 0
-                num_of_nums = 0
-                while (averaging_pos < end_average) and (averaging_pos < len(gyr)-1):	#Start averaging the values within the averaging window
-                    total_sum += gyr[averaging_pos]
-                    num_of_nums += 1
-                    averaging_pos += 1
-                calibration_constant = total_sum / num_of_nums
-                calarray_pos[calibrations_completed] = current #Store calibration start location into an array
-                calarray_constants[calibrations_completed] = calibration_constant #Store calibrations into an array
-                calibrations_completed += 1
-                #print("Start of the average was",start_average)
-                #print("Position of the last touched value was",last_touched_value)
-                #print("Newest calibration calculated:",calibration_constant)
-        if calibration_was_attempted == 1:
-            current = last_touched_value     #Assign current to the last value looked at by the loop, to avoid redundant searches
-        else:
-            current += 1
-    
-    cal_pos_iterator = 0     # Iterator to point to next upcoming calibration position, so we know when to change calibration value
-    for i in range(len(ret_array)):
-        if cal_pos_iterator == 0:     # Unique case for setting the first calibration constant
-            enforcer = calarray_constants[0]
-            cal_pos_iterator = 1
-            #cal_value_iterator = 1
-            ret_array[i] -= enforcer
-        else:
-            if i < calarray_pos[cal_pos_iterator] and i < len(ret_array)-1:       # if the current position hasn't reached the start of the next calibration window
-                ret_array[i] -= enforcer
-            elif i == calarray_pos[cal_pos_iterator] and i < len(ret_array)-1:    # if the current position is at the start of the next calibration window
-                enforcer = calarray_constants[cal_pos_iterator]
-                cal_pos_iterator += 1
-                ret_array[i] -= enforcer
-            elif i > calarray_pos[cal_pos_iterator] and i < len(ret_array)-1 and calarray_pos[cal_pos_iterator] == 0:
-                ret_array[i] -= enforcer
-            else:
-                print("Current position skipped unexpectedly past next calibration window.")
-                print(i)
-                break
-    return ret_array
+print("Graph of X Acceleration vs. Time")
 
-
-threshold = 5 / 8.2  # Set the threshold that passes to the calibration function
-imuG1_array = adaptive_gyroscope_calibration(imuG1_array_not_cal, threshold)
-imuG2_array = adaptive_gyroscope_calibration(imuG2_array_not_cal, threshold)
-imuG3_array = adaptive_gyroscope_calibration(imuG3_array_not_cal, threshold)
-
-G1_comparison = np.stack((imuG1_array_not_cal, imuG1_array), axis=-1)
-print(G1_comparison)
-print("Done calibrating.")
-
-print("Gyro_plot:")
-plt.plot(time_e_array, imuG1_array)
-plt.show()
-print("Gyro_plot:")
-plt.plot(time_e_array, imuG2_array)
-plt.show()
-print("Gyro_plot:")
-plt.plot(time_e_array, imuG3_array)
+plt.plot(time_e_array, imu1_array)
+plt.xlabel("Time (s)")
+plt.ylabel("Acceleration-X (m/s^2)")
 plt.show()
 ```
 
-    The current threshold value is: 0.6097560975609757
-    Total rows of data: 5648
-    Current position skipped unexpectedly past next calibration window.
-    5647
-    The current threshold value is: 0.6097560975609757
-    Total rows of data: 5648
-    Current position skipped unexpectedly past next calibration window.
-    5647
-    The current threshold value is: 0.6097560975609757
-    Total rows of data: 5648
-    Current position skipped unexpectedly past next calibration window.
-    5647
-    [[1.4634146341463417 array([-0.05712001])]
-     [1.4634146341463417 array([-0.05712001])]
-     [1.4634146341463417 array([-0.05712001])]
-     ...
-     [2.3170731707317076 array([0.73378922])]
-     [9.02439024390244 array([7.44110629])]
-     [-0.853658536585366 -0.853658536585366]]
-    Done calibrating.
-    Gyro_plot:
+    Graph of X Acceleration vs. Time
 
 
 
-![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_7_1.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_15_1.png)
 
 
-    Gyro_plot:
-
-
-
-![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_7_3.png)
-
-
-    Gyro_plot:
-
-
-
-![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_7_5.png)
-
+# Center and Calibrate Magnetometer Data
 
 
 ```python
 # Offset variables help in recentering the magnetic data in order to define direction and use trig functions
-#     for some calculations. These values were estimated from data collected from multiple tests and hold fairly well.
-# Magnetic data is relative, so as long as all of the axis share similar magnitude in value, then data should be fine
 M1_offset_var = 219.786
 M2_offset_var = 180
 M3_offset_var = 280
@@ -11575,164 +12376,122 @@ imuM1_array = calibrate_magn_data(imu_array_M1, M1_offset_var)
 imuM2_array = calibrate_magn_data(imu_array_M2, M2_offset_var)
 imuM3_array = calibrate_magn_data(imu_array_M3, M3_offset_var)
 
-#print(imu_array_M1)
-#print(imuM1_array)
+# Check 
+# print(imuM1_array)
 print("Done.")
 ```
 
     Done.
 
+
+# Set up 3xN arrays for Magnetometer and Accel values 
 
 
 ```python
 # Create N x 3 arrays for functions that need them later on, such as Scikit Kinematics
-acc_height = len(imuA1_array)
-print(acc_height)
-gyr_height = len(imuG1_array)
 magn_height = len(imuM1_array)
+acc_height = len(imu1_array)
 
 acc_array = np.zeros(shape=(acc_height,3))
-gyr_array = np.zeros(shape=(gyr_height,3))
 magn_array = np.zeros(shape=(magn_height,3))
 
+print("For Accelerometer: ")
 for x in range(len(acc_array)):
-    acc_array[x,0] = imuA1_array[x]
-    acc_array[x,1] = imuA2_array[x]
-    acc_array[x,2] = imuA3_array[x]
-#print(acc_array)
+    acc_array[x,0] = imu1_array[x]
+    acc_array[x,1] = imu2_array[x]
+    acc_array[x,2] = imu3_array[x]
+print(acc_array)
 
-for x in range(len(gyr_array)):
-    gyr_array[x,0] = imuG1_array[x]
-    gyr_array[x,1] = imuG2_array[x]
-    gyr_array[x,2] = imuG3_array[x]
-#print(gyr_array)
-
+print("\nFor Magnetometer: ")
 for x in range(len(magn_array)):
     magn_array[x,0] = imuM1_array[x]
     magn_array[x,1] = imuM2_array[x]
     magn_array[x,2] = imuM3_array[x]
-#print(magn_array)
+
+print(magn_array)
 print("Done.")
 ```
 
-    5648
+    For Accelerometer: 
+    [[-1.13006318  9.67257471  1.20667764]
+     [-1.07260234  9.44273135  1.18752402]
+     [-1.1492168  10.03649336  1.66636436]
+     ...
+     [ 9.97903252 -0.55545479  1.85790049]
+     [ 9.99818613 -0.42137949  2.06859023]
+     [ 9.55765303 -0.32561143  1.85790049]]
+    
+    For Magnetometer: 
+    [[-190.786 -325.     -83.   ]
+     [-207.786 -328.     -86.   ]
+     [-203.786 -330.     -92.   ]
+     ...
+     [-488.786  -61.    -379.   ]
+     [-485.786  -60.    -380.   ]
+     [-474.786  -59.    -373.   ]]
     Done.
 
+
+# Conversion from fin-frame to board-frame
+
+Orientation from here onwards will be from the board/surfers reference frame (yaw left = turning left)
+
+x = -IMU1, y = -IMU3, z = -IMU2
 
 
 ```python
 # The new array for board reference frame will have the IMUs in columns according to X,Y,Z directions
+print("For Accelerometer:")
 board_acc = acc_array.copy()       # Reassign to the correct axes as stated above
 temp_x_acc = board_acc[:,0] * (-1)
-temp_y_acc = board_acc[:,2] * (-1)
-temp_z_acc = board_acc[:,1] * (-1)
+temp_y_acc = board_acc[:,1] * (-1)
+temp_z_acc = board_acc[:,2] * (-1)
 board_acc[:,0] = temp_x_acc     # X acceleration
 board_acc[:,1] = temp_y_acc     # Y acceleration
 board_acc[:,2] = temp_z_acc     # Z acceleration
+print(board_acc)
 
-#print('X              ', 'Y              ', 'Z')
-#print(acc_array[:4,:])
-#print(board_acc[:4,:])     # Display check to see if they are properly assigned
-board_gyr = gyr_array.copy()
-temp_x_gyr = board_gyr[:,0] * (-1)
-temp_y_gyr = board_gyr[:,2] * (-1)
-temp_z_gyr = board_gyr[:,1] * (-1)
-board_gyr[:,0] = temp_x_gyr
-board_gyr[:,1] = temp_y_gyr
-board_gyr[:,2] = temp_z_gyr
-
+print("\nFor Magnetometer:")
 board_magn = magn_array.copy()
 temp_x_magn = board_magn[:,0] * (-1)
-temp_y_magn = board_magn[:,2] * (-1)
-temp_z_magn = board_magn[:,1] * (-1)
+temp_y_magn = board_magn[:,1] * (-1)
+temp_z_magn = board_magn[:,2] * (-1)
 board_magn[:,0] = temp_x_magn
 board_magn[:,1] = temp_y_magn
 board_magn[:,2] = temp_z_magn
+print(board_magn)
 print("Done.")
 ```
 
+    For Accelerometer:
+    [[  1.13006318  -9.67257471  -1.20667764]
+     [  1.07260234  -9.44273135  -1.18752402]
+     [  1.1492168  -10.03649336  -1.66636436]
+     ...
+     [ -9.97903252   0.55545479  -1.85790049]
+     [ -9.99818613   0.42137949  -2.06859023]
+     [ -9.55765303   0.32561143  -1.85790049]]
+    
+    For Magnetometer:
+    [[190.786 325.     83.   ]
+     [207.786 328.     86.   ]
+     [203.786 330.     92.   ]
+     ...
+     [488.786  61.    379.   ]
+     [485.786  60.    380.   ]
+     [474.786  59.    373.   ]]
     Done.
 
 
-
-```python
-print(board_acc)
-#print(board_gyr)
-#print(board_magn)
-```
-
-    [[  0.55545479 -10.03649336   0.01915361]
-     [  0.55545479 -10.03649336   0.03830723]
-     [  0.5746084  -10.03649336  -0.07661445]
-     ...
-     [  0.19153613  -8.31266816   5.82269844]
-     [ -0.03830723  -7.39329473   6.03338818]
-     [ -0.13407529  -8.04451758   5.68862314]]
-
-
-# THIS IS WHERE I DO ORIENTATION ROTATION MATRIX
+# Azimuth and altitude calculations
 
 
 ```python
-import numpy as np
-from sklearn import preprocessing
-import math
+# Azimuth and Altitude LEGEND:
+# Altitude is the angle between the ground and the vector 
+# Azimuth is the angle going clockwise from 0 deg North:
+# N - 0/360deg, E - 90deg, S - 180deg, W - 270deg
 
-board_acc_norms = preprocessing.normalize(board_acc, norm='l2')
-board_magn_norms = preprocessing.normalize(board_magn, norm='l2')
-
-#print(board_acc[0])
-#print(board_acc_norms[0])
-gravity_vec = board_acc_norms[0]
-entry_1_1 = (math.pow(gravity_vec[1], 2) - (math.pow(gravity_vec[0], 2) * gravity_vec[2]))
-entry_1_1 /= (math.pow(gravity_vec[0], 2) + math.pow(gravity_vec[1], 2))
-entry_2_1 = (-(gravity_vec[0] * gravity_vec[1]) - (gravity_vec[0] * gravity_vec[1] * gravity_vec[2]))
-entry_2_1 /= (math.pow(gravity_vec[0], 2) + math.pow(gravity_vec[1], 2))
-entry_3_1 = -gravity_vec[0]
-first_column = np.array([entry_1_1, entry_2_1, entry_3_1])
-entry_1_2 = entry_2_1
-entry_2_2 = (math.pow(gravity_vec[0], 2) - (math.pow(gravity_vec[1], 2) * gravity_vec[2]))
-entry_2_2 /= (math.pow(gravity_vec[0], 2) + math.pow(gravity_vec[1], 2))
-entry_3_2 = -gravity_vec[1]
-second_column = np.array([entry_2_1, entry_2_2, entry_3_2])
-third_column = np.array([gravity_vec[0], gravity_vec[1], -gravity_vec[2]])
-rotation_matrix = np.column_stack((first_column, second_column, third_column))
-gravity_as_np = np.array(gravity_vec)
-gravity_after_rotation = np.matmul(rotation_matrix, np.transpose(gravity_as_np))
-print(gravity_after_rotation)
-
-ent_1_1 = 1 / (math.sqrt(1 + (math.pow(gravity_vec[1], 2) / math.pow(gravity_vec[0], 2))))
-ent_2_1 = gravity_vec[1] / (gravity_vec[0] * (math.sqrt(1 + (math.pow(gravity_vec[1], 2) / math.pow(gravity_vec[0], 2)))))
-first_col = np.array([ent_1_1, ent_2_1, 0])
-ent_1_2 = -ent_2_1
-ent_2_2 = ent_1_1
-second_col = np.array([ent_1_2, ent_2_2, 0])
-third_col = np.array([0, 0, 1])
-rot_matrix = np.column_stack((first_col, second_col, third_col))
-
-board_acc_rotation = board_acc.copy()
-for x in range(len(board_acc_rotation)):
-    board_acc_rotation[x] = np.matmul(rotation_matrix, np.transpose(board_acc_rotation[x]))
-    
-board_magn_rotation = board_magn.copy()
-for x in range(len(board_magn_rotation)):
-    board_magn_rotation[x] = np.matmul(rot_matrix, np.transpose(board_magn_rotation[x]))
-#print(board_acc_norms)
-#print(board_magn_norms)
-#north_vec = board_magn_norms[0]
-#down_vec = board_acc_norms[0]
-#east_vec = np.cross(down_vec, north_vec)
-#rotation_matrix = np.column_stack((north_vec, east_vec, down_vec))
-#print(rotation_matrix)
-#rotation_matrix = np.transpose(rotation_matrix)
-#print(rotation_matrix)
-```
-
-    [-6.77626358e-18  0.00000000e+00 -1.00000000e+00]
-
-
-
-```python
 # This will get complicated (ie make cases or lots of if statements) when rotations about the heading become more prevalent
 def azimuth(x,y,z):
     real_y = y * (-1) # This is to account for y 
@@ -11746,8 +12505,6 @@ def printAltAzi(alt, azi):
     print ("Alt:", alt, "\n", "Azi:",azi,"\n")
 # These values are uncorrected values: still need to add or subtract 'declination'
 #     (for AziMuth) and 'inclination' (for Altitude) correction values for geographical location
-# Altitude is the angle between the ground and the vector 
-# Azimuth is the angle going clockwise from 0 deg North
 
 heading_altitude = board_magn[:,0].copy()
 heading_azimuth = board_magn[:,0].copy()
@@ -11755,19 +12512,29 @@ heading_azimuth = board_magn[:,0].copy()
 i = 0     #iterator
 #for i in range(len(M1_no_out)):
 while i < len(heading_altitude):
+    factor = 0;
+    # Use acceleration values to calibrate magnetometer
+    if (board_acc[i, 0] >= 0):
+        factor = 1
+    else:
+        factor = -1
+    
     heading_altitude[i] = altitude(board_magn[i,0], board_magn[i,1], board_magn[i,2])
     heading_azimuth[i] = azimuth(board_magn[i,0], board_magn[i,1], board_magn[i,2])
+    heading_azimuth[i] = heading_azimuth[i] * factor
+    
     #printAltAzi(heading_altitude[i],heading_azimuth[i])
     i += 1
 
-heading_azi_plot = plt.figure(figsize=(10,5))
-azi_plot = heading_azi_plot.add_subplot(111)
-azi_plot.plot(time_e_array, heading_azimuth)
-azi_plot.set_title("Azimuth vs. Time")
-azi_plot.set_xlabel("Time Elapsed[sec]")
-azi_plot.set_ylabel("Azimuth [deg]")
-azi_plot.set_ylim([-50,400])
+#for t in range(len(time_e_array)):
+    #printAltAzi(heading_altitude[t], heading_azimuth[t])
+```
 
+# Plot polar azimuth and altitude
+
+
+```python
+# Fixing random state for reproducibility
 heading_alt_plot = plt.figure(figsize=(10,5))
 alt_plot = heading_alt_plot.add_subplot(111)
 alt_plot.plot(time_e_array, heading_altitude)
@@ -11775,225 +12542,117 @@ alt_plot.set_title("Altitude vs. Time")
 alt_plot.set_xlabel("Time Elapsed [sec]")
 alt_plot.set_ylabel("Altitude [deg]")
 plt.show()
+
+np.random.seed(19680801)
+
+# Compute areas and colors
+r = [i for i in range(0, len(board_magn))]
+theta = heading_azimuth/360 * 2 * np.pi
+area = 1
+
+fig = plt.figure(figsize=(10,10))
+ax = fig.add_subplot(111, projection='polar')
+c = ax.scatter(theta, r, c='red', s=area, cmap='hsv', alpha=1)
+
+# Compute areas and colors
+alt_r = [i for i in range(0, len(board_magn))]
+alt_theta = heading_altitude/360 * 2 * np.pi
+alt_area = 1
+alt_colors = theta
+
+fig2 = plt.figure(figsize=(10,10))
+ax2 = fig2.add_subplot(111, projection='polar')
+c2 = ax2.scatter(alt_theta, alt_r, c='blue', s=alt_area, cmap='hsv', alpha=1)
 ```
 
 
-![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_14_0.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_26_0.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_14_1.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_26_1.png)
+
+
+
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_26_2.png)
 
 
 
 ```python
-# Enter the EXACT number that is shown for declination (since yaw and azimuth opposite directions/signs)
-# Enter the EXACT number that is shown for inclination
-declination = 11.5
-inclination = 57.87
-LFF_fick_yaw = (-1)*declination
-LFF_fick_pitch = inclination
-LFF_fick_roll = 0
-
-# Convert angles entered to radians for trig functions
-Y = np.deg2rad(LFF_fick_yaw)
-P = np.deg2rad(LFF_fick_pitch)
-R = np.deg2rad(LFF_fick_roll)
-# Set up the Fick angle matrix
-c11 = np.cos(Y)*np.cos(P)
-c12 = np.cos(Y)*np.sin(P)*np.sin(R) - np.sin(Y)*np.sin(R)
-c13 = np.cos(Y)*np.sin(P)*np.cos(R) + np.sin(Y)*np.sin(R)
-c21 = np.sin(Y)*np.cos(P)
-c22 = np.sin(Y)*np.sin(P)*np.sin(R) + np.cos(Y)*np.cos(R)
-c23 = np.sin(Y)*np.sin(P)*np.cos(R) - np.cos(Y)*np.sin(R)
-c31 = (-1)*np.sin(P)
-c32 = np.cos(P)*np.sin(R)
-c33 = np.cos(P)*np.cos(R)
-
-rotmat_lff2mag = np.array([[c11, c12, c13],
-                        [c21, c22, c23],
-                        [c31, c32, c33]])
-
-print("rotmat_lff2mag: \n", rotmat_lff2mag, "\n")
-lff2mag_rad = rotmat.sequence(rotmat_lff2mag, 'Fick') # Check if the matrix accurately represents the desired Fick angles
-lff2mag_deg = lff2mag_rad * 180/np.pi
-print("lff2mag_deg Fick Angles: \n", lff2mag_deg,"\n")
-
-# Now find the inverse of the matrix, since we want to go from magnetic field to LFF
-#rotmat_mag2lff = np.matrix.transpose(rotmat_lff2mag)
-rotmat_mag2lff = np.linalg.inv(rotmat_lff2mag)
-print("rotmat_mag2lff: \n", rotmat_mag2lff, "\n")
-mag2lff_rad = rotmat.sequence(rotmat_mag2lff, 'Fick')
-mag2lff_deg = mag2lff_rad * 180/np.pi
-print("mag2lff_deg Fick Angles: \n", mag2lff_deg, "\n")
-
-print("Is it identity matrix?: \n", np.matmul(rotmat_lff2mag,rotmat_mag2lff))
-mag2lff_helm_rad = rotmat.sequence(rotmat_mag2lff, 'Helmholtz')
-mag2lff_helm_deg = mag2lff_helm_rad * 180/np.pi
-print("mag2lff_deg Helmholtz Angles: \n", mag2lff_helm_deg, "\n")
-
-Q_mag2lff = rotmat.seq2quat(mag2lff_deg, 'Fick')
-print("Transformation Quaternion for mag2lff: \n", Q_mag2lff) #Print out quaternion describing the transformation
+# Plot first 10 directional changes 
+magnfig = plt.figure(figsize=(20,20))
+magnaxi = magnfig.add_subplot(111, projection='3d')
+magnaxi.scatter(board_magn[0,0], board_magn[0,1], board_magn[0,2], c='black', s=300, marker = "<")
+magnaxi.scatter(board_magn[1:,0], board_magn[1:,1], board_magn[1:,2], c='black', s=10, marker = "o")
+magnaxi.plot(board_magn[:,0], board_magn[:,1], board_magn[:,2], color='green')
+magnaxi.set_xlabel("X Axis ->", fontsize=30)
+magnaxi.set_ylabel("Y Axis ->", fontsize=30)
+magnaxi.set_zlabel("Z Axis ->", fontsize=30)
+plt.show()
 ```
 
-    rotmat_lff2mag: 
-     [[ 0.52116517  0.          0.82984293]
-     [-0.10603225  0.9799247  -0.16883345]
-     [-0.84684357  0.          0.53184206]] 
-    
-    lff2mag_deg Fick Angles: 
-     [-11.5   57.87   0.  ] 
-    
-    rotmat_mag2lff: 
-     [[ 5.42737678e-01 -0.00000000e+00 -8.46843566e-01]
-     [ 2.07620339e-01  1.02048657e+00  3.65362550e-17]
-     [ 8.64192485e-01  0.00000000e+00  5.31842059e-01]] 
-    
-    mag2lff_deg Fick Angles: 
-     [ 20.933987   -59.79062512   0.        ] 
-    
-    Is it identity matrix?: 
-     [[ 1.00000000e+00  0.00000000e+00  7.09307209e-17]
-     [-1.13267885e-17  1.00000000e+00  1.91919225e-17]
-     [ 1.27816841e-17  0.00000000e+00  1.00000000e+00]]
-    mag2lff_deg Helmholtz Angles: 
-     [ 1.19829344e+01 -6.20605416e+01 -2.14000502e-15] 
-    
-    Transformation Quaternion for mag2lff: 
-     [[ 0.85251145  0.09054692 -0.49012302  0.15749573]]
+
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_27_0.png)
+
+
+# Compare Smartfin data to buoy data from station 201
 
 
 
 ```python
-# Yaw rotation - convert azimuth to yaw, since they are opposites of each other in direction
-print("Initial Azimuth and Altitude: \n", heading_azimuth[0], heading_altitude[0], "\n")
-init_yaw = heading_azimuth[0] * (-1)
-init_pos_first_rotation = rotmat.R('z', init_yaw)                               #print(init_pos_first_rotation, "\n")
+# Plot Smartfin data
+heading_azi_plot = plt.figure(figsize=(10,5))
+azi_plot = heading_azi_plot.add_subplot(111)
+azi_plot.plot(time_e_array, heading_azimuth)
+azi_plot.set_title("Azimuth vs. Time")
+azi_plot.set_xlabel("Time Elapsed[sec]")
+azi_plot.set_ylabel("Azimuth [deg]")
 
-rotmat_first_init_rot_rad = rotmat.sequence(init_pos_first_rotation, to='Fick')
-rotmat_first_init_rot_deg = rotmat_first_init_rot_rad * 180/np.pi               #print(rotmat_first_init_rot_deg)
-
-# Pitch rotation - convert alitude to pitch, since they are opposites of each other in direction
-init_pitch = heading_altitude[0] * (-1)
-init_pos_second_rotation = rotmat.R('y', init_pitch)                            #print(init_pos_second_rotation, "\n")
-
-rotmat_second_init_rot_rad = rotmat.sequence(init_pos_second_rotation, to='Fick')
-rotmat_second_init_rot_deg = rotmat_second_init_rot_rad * 180/np.pi             #print(rotmat_second_init_rot_deg)
-
-rotmat_init_pos = np.matmul(init_pos_first_rotation, init_pos_second_rotation)  #print(rotmat_init_pos, "\n")
-
-# Combine rotations into a single sequence of rotations
-Initial_Position_offset_rad = rotmat.sequence(rotmat_init_pos, to='Fick')
-Initial_Position_offset_deg = Initial_Position_offset_rad * 180/np.pi
-Q_init_pos = rotmat.seq2quat(Initial_Position_offset_deg, 'Fick')
-print("Initial Orientation Rotation Matrix: \n", rotmat_init_pos, "\n")
-print("Initial Orientation Fick Angles: \n", Initial_Position_offset_deg, "\n")
-print("Initial Orientation Quaternion: \n", Q_init_pos)
+print()
+# Get buoy data from CDIP website
+# Link: https://cdip.ucsd.edu/themes/?d2=p70:s:201&zoom=auto&pub_set=public&regions=california_south&tz=UTC&units=standard
 ```
 
-    Initial Azimuth and Altitude: 
-     85.73392596704763 -53.484897944244686 
     
-    Initial Orientation Rotation Matrix: 
-     [[ 0.04426359  0.99722936  0.05978585]
-     [-0.59338602  0.07438826 -0.80147328]
-     [-0.80370005  0.          0.59503465]] 
+
+
+
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_29_1.png)
+
+
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-30%20at%2012.20.11%20AM.png)
+
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-30%20at%2012.20.17%20AM.png)
+
+```python
+# Calculate average heading using my own graph
+total_sum = 0
+for i in heading_azimuth:
+    total_sum += i
+
+my_average = total_sum/len(heading_azimuth)
+expected_average = 282.41
+
+print("My calculated average heading (deg) is:")
+print(my_average)
+
+print("\nThe expected heading (deg) is:")
+print(expected_average)
+
+# Calculate error in findings
+error_percent = (my_average - expected_average) / expected_average
+print("\nThe percentage error in my model is:")
+print(error_percent)
+```
+
+    My calculated average heading (deg) is:
+    286.95832871711616
     
-    Initial Orientation Fick Angles: 
-     [-85.73392597  53.48489794   0.        ] 
+    The expected heading (deg) is:
+    282.41
     
-    Initial Orientation Quaternion: 
-     [[ 0.65453925  0.30612117  0.32980677 -0.60753247]]
+    The percentage error in my model is:
+    0.016105409571602048
 
 
-
-```python
-# Calculate the delta quaternions relative to the Earth's magnetic reference frame from the rate, accelerometer, gyro,
-#     and magnetic data. All functions automatically iterate through arrays unless specified otherwise
-rate = 33 # Frequency of data polling in Hz
-board_gyr_rad = board_gyr * np.pi/180     # Converting from degrees to radians for the kalman function to create quaternions
-delta_quats = imus.kalman(rate,board_acc_rotation,board_gyr_rad,board_magn_rotation)
-#print(len(delta_quats))
-#print(delta_quats)
-print("Kalman quaternions finished.")
-
-init_rotated_quats = quat.q_mult(Q_init_pos, delta_quats) # Using delta_quats instead of vector quats to avoid unit length
-#print(init_rotated_quats, "\n")
-
-#init_rotated_quats2 = quat.q_mult(delta_vectors, Q_init_pos)
-#print(init_rotated_quats2)
-print("Initial orientation quaternion applied to Kalman quats.")
-
-final_orient_quats = quat.q_mult(Q_mag2lff, init_rotated_quats)
-#print(final_orient_quats) # Still delta quaternions, not absolute position/angles
-print("Magnetic to LFF quaternion applied to other quats.")
-```
-
-    Kalman quaternions finished.
-    Initial orientation quaternion applied to Kalman quats.
-    Magnetic to LFF quaternion applied to other quats.
-
-
-
-```python
-#vector_quats = quat.q_vector(delta_quats)
-print(delta_quats)
-print(init_rotated_quats)
-```
-
-    [[ 1.          0.          0.          0.        ]
-     [ 0.99909679  0.02915118 -0.03062097  0.00426274]
-     [ 0.9971206   0.05062205 -0.05599647  0.00723215]
-     ...
-     [ 0.82611918  0.40650447 -0.39012711  0.00905862]
-     [ 0.82549396  0.40825509 -0.38947518  0.01402075]
-     [ 0.82198732  0.40656892 -0.3987823   0.00335126]]
-    [[ 0.65453925  0.30612117  0.32980677 -0.60753247]
-     [ 0.65771302  0.30772791  0.29045106 -0.62318159]
-     [ 0.66001987  0.30673938  0.25923678 -0.63488661]
-     ...
-     [ 0.55045777  0.28493841 -0.23263151 -0.74945909]
-     [ 0.55231228  0.28792548 -0.23499357 -0.74620914]
-     [ 0.54712071  0.27657511 -0.23795139 -0.75335534]]
-
-
-
-```python
-# Enter 2 to view geographic animation, 1 to view raw animation, otherwise set to 0 for none
-view_animation = 2
-print(len(delta_quats))
-print(np.floor(1000/60))
-print("Done.")
-```
-
-    5648
-    16.0
-    Done.
-
-
-
-```python
-pygame.init()
-if view_animation == 1:
-    #view.orientation(quat_array, out_file=None, title_text='Ride 13735 Filtered', deltaT = 1000)
-    viewer = view.Orientation_OGL(delta_quats, rate = 30) #Make the simulation run at 250ms intervals, so show "real time" movement
-    viewer.run(looping=False, rate=120)                     #Force the simulation to run at 4Hz to match the 250ms intervals
-    # Close the window to prevent kernel crash at the end
-    pygame.display.quit()
-    #view.ts(quat_array)
-elif view_animation == 2:
-    viewer = view.Orientation_OGL(final_orient_quats, rate == 30)
-    viewer.run(looping=False, rate = 120) # Run it at 4 times speed to speed things up
-    pygame.display.quit()
-print("All Done.")
-```
-
-    All Done.
-
-
-
-```python
-
-```
-
-
+# With error of just 1.61%, model is highly accurate!
