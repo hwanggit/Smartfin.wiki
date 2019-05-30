@@ -8,10 +8,9 @@
       + **[Samprith](https://github.com/hwanggit/Smartfin/wiki/Dead-Reckoning)**
       + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction)**
    + **[Milestone 2](https://github.com/hwanggit/Smartfin/wiki/Milestone-2)**
-      + **[Jasmine]()**
-      + **[Brendon]()**
-      + **[Samprith]()**
-      + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction)**
+      + **[Jasmine](https://github.com/hwanggit/Smartfin/wiki/Wave-Period)**
+      + **[Brendon and Samprith](https://github.com/hwanggit/Smartfin/wiki/Initial-Orientation)**
+      + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction-2)**
 + **[Schedule](https://github.com/hwanggit/Smartfin/wiki/Schedule)**
 + **[Solutions](https://github.com/hwanggit/Smartfin/wiki/Solutions-(So-Far))**
 + **[References](https://github.com/hwanggit/Smartfin/wiki/References)**
