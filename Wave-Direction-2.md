@@ -1572,10 +1572,9 @@ print()
 ![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_29_1.png)
 
 
-<img src='./CDIPdirection.png'>
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-30%20at%2012.20.11%20AM.png)
 
-<img src='./AverageDirection.png'>
-
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-30%20at%2012.20.17%20AM.png)
 
 ```python
 # Calculate average heading using my own graph
