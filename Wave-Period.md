@@ -1757,27 +1757,27 @@ print("Done")
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_1.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_1.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_2.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_2.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_3.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_3.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_4.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_4.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_5.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_5.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_6.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_6.png)
 
 
     Done
@@ -1815,15 +1815,15 @@ createPlot(df_converted,'IMU A3')
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_7.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_7.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_8.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_8.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_9.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_9.png)
 
 
 
@@ -6892,7 +6892,7 @@ plt.show()
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_25_10.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_25_10.png)
 
 
 ## Perform Wave Train Analysis on Floating Data
@@ -7120,15 +7120,15 @@ print("Using butterworth filter bc it is designed to have a flat frequency respo
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_40_1.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_40_1.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_40_2.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_40_2.png)
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_40_3.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_40_3.png)
 
 
     Done.
@@ -7194,7 +7194,7 @@ plt.show()
 ```
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_43_0.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_43_0.png)
 
 
 
@@ -7344,7 +7344,7 @@ plt.show()
 
 
 
-![png](https://github.com/hwanggit/Smartfin/tree/master/Images/output_49_1.png)
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_49_1.png)
 
 
 
