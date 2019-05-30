@@ -1518,19 +1518,15 @@ c2 = ax2.scatter(alt_theta, alt_r, c='blue', s=alt_area, cmap='hsv', alpha=1)
 ```
 
 
-    ------------------------------------------------------------------
-
-    NameError                        Traceback (most recent call last)
-
-    <ipython-input-2-5a43dd5bc952> in <module>
-          1 # Fixing random state for reproducibility
-    ----> 2 heading_alt_plot = plt.figure(figsize=(10,5))
-          3 alt_plot = heading_alt_plot.add_subplot(111)
-          4 alt_plot.plot(time_e_array, heading_altitude)
-          5 alt_plot.set_title("Altitude vs. Time")
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_26_0.png)
 
 
-    NameError: name 'plt' is not defined
+
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_26_1.png)
+
+
+
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_26_2.png)
 
 
 
@@ -1548,19 +1544,7 @@ plt.show()
 ```
 
 
-    ------------------------------------------------------------------
-
-    NameError                        Traceback (most recent call last)
-
-    <ipython-input-1-aa06531b9f51> in <module>
-          1 # Plot first 10 directional changes
-    ----> 2 magnfig = plt.figure(figsize=(20,20))
-          3 magnaxi = magnfig.add_subplot(111, projection='3d')
-          4 magnaxi.scatter(board_magn[0,0], board_magn[0,1], board_magn[0,2], c='black', s=300, marker = "<")
-          5 magnaxi.scatter(board_magn[1:,0], board_magn[1:,1], board_magn[1:,2], c='black', s=10, marker = "o")
-
-
-    NameError: name 'plt' is not defined
+![png](https://github.com/hwanggit/Smartfin/blob/master/Images/output_27_0.png)
 
 
 # Compare Smartfin data to buoy data from station 201
