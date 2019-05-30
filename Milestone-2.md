@@ -6,7 +6,7 @@
 
 # Individual Milestone Goals:
 
-### Jasmine's Milestone Goals: 
+### Jasmine's Milestone Goals (Repeated): 
 
 **To get a B** in this class, I need to collect data from an experiment where we float a surfboard with a Smartfin next to CDIP Buoy #201 (closest buoy to Scripps pier), analyze the data, and write-up the results of how our two methods for determining wave statistics--spectral analysis and wave train analysis to determine wave height and wave period--compares to CDIP results from same day data. **To get an A**, in addition to the above goal, I also need to analyze data from an actual labelled surf session and do a similar write-up which compares our methodology and the Smartfin’s results to same-day CDIP buoy data for wave height and wave period.
 
