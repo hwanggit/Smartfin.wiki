@@ -209,7 +209,7 @@ In order to determine how our methodology would perform in an actual real world 
 #Attempting to calculate significant wave height from data generated from SmartFin (https://smartfin.org/)
 #Research consulted: https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1
 ```
-
+![alt_text](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-09%20at%2011.31.58%20AM.png)
 
 ```python
 import matplotlib
