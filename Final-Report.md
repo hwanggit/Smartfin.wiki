@@ -1,5 +1,5 @@
-**[Further analysis of Wave Height and Period](https://github.com/hwanggit/Smartfin/wiki/Wave-Period)**
+**[Further analysis of Wave Height and Period]()**
 
-**[Initial Orientation Method](https://github.com/hwanggit/Smartfin/wiki/Initial-Orientation)**
+**[Initial Orientation Method]()**
 
-**[Wave Direction for Surf Data](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction-2)**
+**[Wave Direction for Surf Data](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction-Surf-Data)**
