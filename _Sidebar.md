@@ -11,8 +11,8 @@
       + **[Jasmine](https://github.com/hwanggit/Smartfin/wiki/Wave-Period)**
       + **[Brendon and Samprith](https://github.com/hwanggit/Smartfin/wiki/Initial-Orientation)**
       + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction-2)**
+         + **[Surf Data](https://github.com/hwanggit/Smartfin/wiki/Surf-Data)**
    + **[Final Report](https://github.com/hwanggit/Smartfin/wiki/Final-Report)**
-      + **[Howard](https://github.com/hwanggit/Smartfin/wiki/Wave-Direction-Surf-Data)**
 + **[Schedule](https://github.com/hwanggit/Smartfin/wiki/Schedule)**
 + **[Solutions](https://github.com/hwanggit/Smartfin/wiki/Solutions-(So-Far))**
 + **[References](https://github.com/hwanggit/Smartfin/wiki/References)**
