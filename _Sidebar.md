@@ -14,5 +14,6 @@
          + **[Surf Data](https://github.com/hwanggit/Smartfin/wiki/Surf-Data)**
    + **[Final Report](https://github.com/hwanggit/Smartfin/wiki/Final-Report)**
 + **[Schedule](https://github.com/hwanggit/Smartfin/wiki/Schedule)**
++ **[Final Video](https://github.com/hwanggit/Smartfin/wiki/Final-Video)**
 + **[Solutions](https://github.com/hwanggit/Smartfin/wiki/Solutions-(So-Far))**
 + **[References](https://github.com/hwanggit/Smartfin/wiki/References)**
