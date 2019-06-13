@@ -34,7 +34,7 @@ In order to complete the aforementioned tasks, our project was split into four s
 
 Once we obtain the Smartfin’s vertical acceleration signal, we can perform both spectral analysis and wave train analysis, which are our two methodologies for determining significant wave height and wave period. These are our steps for performing spectral analysis: (1) detrend the data, (2) take the FFT of acceleration, (3) shift the FFT of acceleration, (4) normalize the FFT, (5) multiple the FFT signal by 1/w^2 where w= 2*pi*f (f is the peak frequency that we got from the FFT of acceleration, in this case it was approx 0.16). After performing spectral analysis, we get the following graph after using the above acceleration signal as the input signal. The graph now shows vertical displacement in the frequency domain.
 
-![image alt text](image_0.png)![image alt text](image_1.png)
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/dir_image_0.png)![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/dir_image_1.png)
 
 *Figure 1. Buoy Calibrator Experiment: Smartfin vertical vcceleration (left), same signal as vertical displacement in frequency domain (right) *
 
@@ -195,11 +195,11 @@ def altitude(x,y,z):
 
 Figure 1: Azimuth-time plot and polar representation
 
-![image alt text](image_2.png)![image alt text](image_3.png)
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/dir_image_2.png)![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/dir_image_3.png)
 
 Once the azimuth and time graph can be visualized, it is clear that these values need to be averaged to get an average total heading for the entire trip. Theoretically, since these values represent the direction the Smartfin is being pushed at any time interval, the average heading should provide the direction of waves for this trip. The experimental average can then be compared to same day CDIP data to get a percentage error. 
 
-![image alt text](image_4.png)
+![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/dir_image_4.png)
 
 Figure 3: CDIP graphs for wave direction as reference
 
@@ -215,7 +215,7 @@ To get a baseline idea of how accurate our rotation matrix could determine the o
 
 **Analysis 1: Dead Reckoning Visualization using Algorithm Mapping versus Garmin Virb Mapping**
 
-**![image alt text](image_5.png)**  **![image alt text](image_6.png)**
+**![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/dir_image_5.png)**  **![image alt text](https://github.com/hwanggit/Smartfin/blob/master/Images/dir_image_6.png)**
 
            Figure 1. GPS Based Labels                    Figure 2. IMU Dead Reckoning Labels
 
