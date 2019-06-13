@@ -24,11 +24,11 @@ In order to create a robust model that can accomplish both of the previous subgo
 
 Another aim of this project is to map surfer location while they move about the ocean. We decided that this would be an extra-credit subproject that we would work on only if we had time. Even though the Smartfin contains a GPS, GPS signals do not propagate well underwater. Therefore, to compute the path the Smartfin traveled on, it is necessary to use the IMU data and Smartfin orientation code to predict surfer movement. Since all of the IMU data are oriented based on the IMU frame of reference, we transform these vectors to earth-centered, earth-coordinate frame (ECEF), by using the rotation matrix described above. Now with the direction of the accelerometer calibrated, we double integrate this vector in order to get the displacement, and then we use this displacement and direction in order to predict the next position of the surfer from the current position.
 
-**Technical Material **
+**Technical Material**
 
 In order to complete the aforementioned tasks, our project was split into four subprojects. The first subproject was concerned with calculating significant wave height and wave period, the second with computing wave direction, the third with visualizing and mapping surfer location, and the fourth with determining the orientation of the Smartfin. 
 
-**Section A. Calculating significant wave height and wave period **
+**Section A. Calculating significant wave height and wave period**
 
 **Spectral Analysis**
 
@@ -97,7 +97,7 @@ Standard Error
 </table>
 
 
-**Analysis ****2: Benchmarking Pool Displacement Controlled Experiments**
+**Analysis** **2: Benchmarking Pool Displacement Controlled Experiments**
 
 *Figure 3. Vertical Acceleration vs. time for each of the controlled pool sub-experiments.*
 
@@ -177,7 +177,7 @@ Error
 </table>
 
 
-**Section B. Wave Direction **
+**Section B. Wave Direction**
 
 	Besides wave height, period and frequency, wave direction is also an essential aspect of wave behaviour that we need to quantify and model. This new model uses the raw magnetometer values given by the Smartfin’s 3-D compass and scales this vector using the accelerometer values. The raw values must first undergo a calibration process where the null readings are dropped, converted to the appropriate units and changed to the surfer’s reference frame. After calibrating these values, the next step is to calculate the azimuth and altitude of the trip, and then plot the azimuth against time. The following functions were used to calculate azimuth and altitude:
 
@@ -205,7 +205,7 @@ Figure 3: CDIP graphs for wave direction as reference
 
 	Comparing to CDIP data, my calculated average heading (deg) is: 286.96. The expected heading (deg) is: 282.41 and the percentage error in my model is: 0.016, or 1.6%. It is possible to further validate this model by testing with labeled data from real surf session data. Using labelled Smartfin footage, we can verify the accuracy of this algorithm on "floating" portions of a Smartfin surf session. After applying the same wave direction calculations mentioned above, a heading of 195.5 degrees [SW] was achieved, which needs to be validated with CDIP data from November 7th to get a percentage error. Overall, we believe that the model is accurate to a large degree, showing only 1.61% error for the CDIP buoy float experiment. As for real world data, this error still needs to be verified. The goal of creating a model with error below 10% was achieved. 
 
-**Section C. Smartfin Orientation **
+**Section C. Smartfin Orientation**
 
 **Analysis 1: Orientation Visualization using Simulation versus Recording of Surf Session**
 
@@ -215,13 +215,13 @@ To get a baseline idea of how accurate our rotation matrix could determine the o
 
 **Analysis 1: Dead Reckoning Visualization using Algorithm Mapping versus Garmin Virb Mapping**
 
-![image alt text](image_5.png)**  **![image alt text](image_6.png)
+**![image alt text](image_5.png)**  **![image alt text](image_6.png)**
 
            Figure 1. GPS Based Labels                    Figure 2. IMU Dead Reckoning Labels
 
 Our goal is to create a model that would allow us to determine surfer position without using GPS coordinates. We want to move away from using an inconsistent GPS model (as shown in the image on the left) and create a model that will allow us to determine surfer position every 0.2 seconds. In order to determine how accurate our model is, our team used a Garmin Virb waterproof sports camera, which gave us the GPS location of the Smartfin in periodic intervals to create a mapping as shown on the left. We then took our dead reckoning map and created the second mapping as shown on the right. We then visually compared the output with the Garmin Virb output to check for accuracy (we can see the results of the two maps above). 
 
-**Milestones **
+**Milestones**
 
 **Section A. Updated Project Schedule***
 
@@ -337,7 +337,7 @@ Start filming video project. </td>
 
 **Section B. Overview of Milestones**
 
-**Part 1. Significant Wave Height and Wave Period Milestones **
+**Part 1. Significant Wave Height and Wave Period Milestones**
 
 	For the significant wave height and wave period subproject, the main milestones were:
 
@@ -349,7 +349,7 @@ Start filming video project. </td>
 
 4. And finally, computing significant wave height and wave period from real surf sessions, where the surf sessions were videotaped and surfer motion at 1s time intervals was recorded.
 
-**Part 2. Wave Direction Milestones **
+**Part 2. Wave Direction Milestones**
 
 For wave direction, the main milestones were: 
 
@@ -359,7 +359,7 @@ For wave direction, the main milestones were:
 
 3. Verify model on real surf session data by labeling surf session and selecting test values.
 
-**Part 3. Smartfin Orientation Milestones **
+**Part 3. Smartfin Orientation Milestones**
 
 	For the orientation subproject, the main milestones were:
 
@@ -371,7 +371,7 @@ For wave direction, the main milestones were:
 
 4. Use a video recording of the surf session to visually compare the accuracy of the simulation.
 
-**Part 4. Surfer Location and IMU Dead Reckoning Milestones **
+**Part 4. Surfer Location and IMU Dead Reckoning Milestones**
 
 For the dead reckoning extra-credit subproject, the main milestones were:
 
@@ -383,11 +383,11 @@ For the dead reckoning extra-credit subproject, the main milestones were:
 
 	
 
-**Milestone Completion: **
+**Milestone Completion:**
 
 Almost all of these milestones were accomplished and their results are included in the previous "technical material" section of this paper; the only milestones that were not accomplished include: (1) the rotation matrix that we are using does not appear to be very accurate, and (2) we still need to verify the wave direction model on CDIP data taken from a same-day surf session.
 
-**Conclusion **
+**Conclusion**
 
 	In conclusion, we were able to accomplish all of the main goals that we set out to accomplish for this project. For the Wave Height and Wave Period subgoal, we were able to benchmark our previous experiments which included computing significant wave height and peak wave period. This process allowed us to quantify how we expect our algorithms to perform in the best case scenario. From there, we experimented on real world ocean data in order to see how our algorithms performed in actual ocean conditions, which were much more variable and much more realistic than our experiments. Although this introduced more error into our calculations, these experiments helped validate our algorithms in real world ocean conditions. The final experiment that was performed for this subgoal was computing wave height and wave period from a real surf session. We decided to calculate these statistics specifically from portions of a surfer’s surf session where the surfer is floating. Even though we got very accurate results for wave period (4.7% error), we received very inaccurate results for significant wave height (62% error). In the future, we will need to run more experiments on surf sessions as well as test our accuracy calculating each statistic during different types of surfer motion, such as paddling and surfing. Overall, successful completion of this subgoal will allow oceanographers to crowdsource the computation of wave height and wave period in nearshore environments by utilizing surfers. 
 
@@ -401,7 +401,7 @@ Our Wave Direction model behaved as expected, and we were able to successfully c
 
 **References**
 
-L. C. BENDER III, N. L. GUINASSO JR., AND J. N. WALPERT.** **"A Comparison of Methods for Determining Significant Wave Heights." *Journal of Atmospheric and Oceanic Technologies. June 2010. *[https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1](https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1)
+L. C. BENDER III, N. L. GUINASSO JR., AND J. N. WALPERT. "A Comparison of Methods for Determining Significant Wave Heights." *Journal of Atmospheric and Oceanic Technologies. June 2010.*[https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1](https://journals.ametsoc.org/doi/pdf/10.1175/2010JTECHO724.1)
 
 Hughes, Mark. "How to Interpret IMU Sensor Data for Dead-Reckoning: Rotation Matrix Creation." *All About*
 
