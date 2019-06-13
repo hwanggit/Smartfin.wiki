@@ -7,6 +7,8 @@
 ```
 ![alt_text](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-05-09%20at%2011.31.58%20AM.png)
 
+![alt_text](https://github.com/hwanggit/Smartfin/blob/master/Images/Screen%20Shot%202019-06-13%20at%203.00.40%20PM.png)
+
 ```python
 import matplotlib
 import matplotlib.pyplot as plt
